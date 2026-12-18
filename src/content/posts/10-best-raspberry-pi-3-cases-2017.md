@@ -64,7 +64,7 @@ The Eleduino is a strong, functional and really a beautiful case but one small c
 
 ## 5. Flirc Raspberry Pi Case
 
-![Flirc Aluminium Kodi Case](/images/uploads/2017/03/flirc-alum-case.jpg)
+<span class="img-missing">Image not preserved: Flirc Aluminium Kodi Case</span>
 
 The Flirc case construction is a little more outside the box (pardon the pun), it consists of a very solid aluminum body with a plastic top and the bottom. The unique part of the Flirc case is the way that they have used the whole aluminum body as a heat sink, this means that even under the heaviest processing load the Pi still maintains an acceptable operating temperature.
 
@@ -96,7 +96,7 @@ All in all, this is one of my favorite cases for projects where my Pi is going t
 
 ## 7. Zebra Wood Case with Raspberry Inlay
 
-![C4 Labs Zebra Wood Inlay Case](/images/uploads/2017/03/zebra-wood-inlay.jpg)
+<span class="img-missing">Image not preserved: C4 Labs Zebra Wood Inlay Case</span>
 
 This case is from the passively cooled Zebra series but I think this one really stands out, it has a very attractive Raspberry wood inlay with a Philippine mahogany layer, the other layers are made from acrylic. Like other similarly layered cases, this one provides excellent access to all of the main ports on the Pi, there is a pass-through slot for the GPIO, camera and display ribbon cables as well as holes on the underside for convenient mounting.
 
@@ -110,7 +110,7 @@ There is a wide range of [Zebra case colors and styles](http://amzn.to/2nzQeZh) 
 
 ## 8. Zebra Virtue – Black Ice
 
-![C4 Labs Zebra Wood Inlay Case](/images/uploads/2017/03/zebra-virtue-black-ice.jpg)The Zebra Virtue series of cases all come with active cooling in the form of a very quiet 5-volt top-mounted fan, again this is a layered acrylic style case that keeps your Pi is well protected. The active cooling in this case will ensure that your Pi 3 runs cool even under the heaviest of processing loads.
+<span class="img-missing">Image not preserved: C4 Labs Zebra Wood Inlay Case</span>The Zebra Virtue series of cases all come with active cooling in the form of a very quiet 5-volt top-mounted fan, again this is a layered acrylic style case that keeps your Pi is well protected. The active cooling in this case will ensure that your Pi 3 runs cool even under the heaviest of processing loads.
 
 The top and bottom plates are custom-etched with sleek graphics that frame the fan, again this case is supplied with rubber feet, 3 heat sinks and your Pi board is firmly locked into the middle of the case.
 
@@ -122,7 +122,7 @@ There is a pass-through slot for the GPIO, camera and display ribbon cables as w
 
 ## 9. The Invasion
 
-![C4 Labs Invasion Case](/images/uploads/2017/03/invasion.jpg)The Invasion is one of the coolest cases I have ever seen, both literally and figuratively. The styling is great and the design allows enough airflow for passive cooling at moderate workloads, when you add the included fan and 3 heat sinks the active cooling of the Pi board is incredible.
+<span class="img-missing">Image not preserved: C4 Labs Invasion Case</span>The Invasion is one of the coolest cases I have ever seen, both literally and figuratively. The styling is great and the design allows enough airflow for passive cooling at moderate workloads, when you add the included fan and 3 heat sinks the active cooling of the Pi board is incredible.
 
 The case is made of matte black acrylic and is really designed to be used as a housing for a media center, access to the camera and display ports is through a slot in the rear, if necessary the GPIO ports are accessible through the large opening in the side but this may not be practical if you have also installed the fan.
 
@@ -138,7 +138,7 @@ Overall, this really is a beautiful case, it’s not heavy duty by any means bu
 
 ## 10. The Bel-Aire
 
-![C4 Labs Bel-Aire Wooden Case](/images/uploads/2017/03/bel-aire.jpg)The Bel Aire is the hot rod of Raspberry Pi cases, made completely from wood and with a two-tone laser finish this is a beautifully crafted case. It comes in 4 pieces that snap together with 4 screws to securely hold your Pi in place. Just like the Invasion, this is a larger-sized enclosure that as well as providing good protection is meant to be seen.
+<span class="img-missing">Image not preserved: C4 Labs Bel-Aire Wooden Case</span>The Bel Aire is the hot rod of Raspberry Pi cases, made completely from wood and with a two-tone laser finish this is a beautifully crafted case. It comes in 4 pieces that snap together with 4 screws to securely hold your Pi in place. Just like the Invasion, this is a larger-sized enclosure that as well as providing good protection is meant to be seen.
 
 The top piece of the box is held in position purely by friction so this is not the case that you want to throw in a bag and take with you, there is good access to all the ports and a slot to allow a ribbon cable to the GPIO ports.
 

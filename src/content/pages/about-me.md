@@ -6,7 +6,7 @@ updated: "2019-05-30"
 ---
 
 Hi All  
-![Man Running Marathon](/images/uploads/2016/06/2014-Marathon.jpeg)  
+<span class="img-missing">Image not preserved: Man Running Marathon</span>  
 My name is Dominic, I live in beautiful city on the west coast of Australia called Perth, the Raspberry Pi has been a hobby of mine for a few yeas now, I bought my first Raspberry Pi back in 2014 with the intention creating a Media Centre for the house using OPENELEC and KODI.  While this was fun and worked successfully I really didn’t feel that I learnt a great deal as you pretty much just follow the instructions, load the software and your done.
 
 The more I read about the Raspberry Pi the more I wanted to do a project with it that would be useful in the real world.  I always find I learn a lot more when doing something practically as it always throws up a lot of problems that you just don’t anticipate.

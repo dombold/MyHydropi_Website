@@ -23,9 +23,9 @@ In this tutorial I will be using the following materials:
 
 First you need to access the Command Line Interface (CLI), you can do this either via SSH with [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) if you already know the IP address of your Pi or if you have a monitor connected with the desktop screen you can access the command prompt via the main menu – *Menu/Accessories/Terminal* as shown below*.*
 
-![Putty connection using IP address](/images/uploads/2017/03/putty_ip_address-2.png)
+<span class="img-missing">Image not preserved: Putty connection using IP address</span>
 
-![Raspberry Pi Main Menu](/images/uploads/2019/06/Raspberry-Pi-Terminal-Menu.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Main Menu</span>
 
 ## Set an Ethernet Static IP
 
@@ -37,7 +37,7 @@ sudo nano /etc/dhcpcd.conf
 
 You should now be in editing mode and see the following screen, using the down arrow scroll to near the bottom of the file.
 
-![dhcpcd screen shot](/images/uploads/2019/06/dhcpcd-screen-shot.jpg)
+<span class="img-missing">Image not preserved: dhcpcd screen shot</span>
 
 There you will see the entry “Example static IP configuration:”, to configure a static IP for the Ethernet (eth0) you will need to remove the “#” where appropriate and edit the values below to suit your network.
 
@@ -62,7 +62,7 @@ static domain_name_servers=192.168.1.1 8.8.8.8 fd51:42f8:caae:d92e::1
 
 Your *dhcpcd.conf* file should now look something like this, note that I have left the # in place with regards to the static ip6_address. If you want to set a static ip6 address, remove the # and enter the address then add the # back to the static ip_address line above.
 
-![Raspberry Pi dhcpcd eth0 config](/images/uploads/2019/06/dhcpcd-eth0-config.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi dhcpcd eth0 config</span>
 
 To exit the editor, press *ctrl+x*
 
@@ -80,7 +80,7 @@ To confirm that your changes have been successful log back into your RPi using t
 ifconfig
 ```
 
-![Raspberry Pi eth0 ifconfig output](/images/uploads/2019/06/eth0-ifconfig-output.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi eth0 ifconfig output</span>
 
 If all has gone well you have now successfully set up your Ethernet static IP.
 
@@ -107,7 +107,7 @@ static domain_name_servers=192.168.1.1 8.8.8.8 fd51:42f8:caae:d92e::1
 
 Your dhcpcd.conf file should now look similar to this.
 
-![Raspberry Pi eth0 and wlan0 config](/images/uploads/2019/06/eth0-and-wlan0-ifconfig-output.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi eth0 and wlan0 config</span>
 
 To exit the editor, press *CTRL+X, then* “Y”, then hit Enter
 
@@ -123,7 +123,7 @@ Again, to confirm that your changes have been successful log back into your RPi
 ifconfig
 ```
 
-![Raspberry Pi ifconfig output](/images/uploads/2019/06/eth0-and-wlan0-ifconfig-output-2.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi ifconfig output</span>
 
 The wlan0 address has now been set to our static IP address (Note the wired ethernet cable is not installed).
 

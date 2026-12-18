@@ -29,7 +29,7 @@ The first thing you need to know is that this is not a “Raspberry Pi for Begin
 
 This book is reasonably well organized and fairly easy to follow but compared too other RPi books this one goes into much more detail, at over 700 pages it covers a wide range of topics and by its very nature most of these are only covered in a superficial way. Given its length, you are bound to find something in it that appeals to you and will help you with your project. At the very least if you take the time it will give you a much better understanding of both the basic and advanced topics so that you can start asking the right questions to complete your own projects.
 
-![Raspberry Pi Computer](/images/uploads/2016/06/Raspberry_Pi_Sample.jpg)The book isn’t designed to hold your hand all the way through a pre-defined project but rather to give you the building blocks necessary to create your own. Descriptions and examples are given of how to create various common circuits, setup communications protocols, the Internet of Things (IoT) and an extensive overview of the Raspberry Pi hardware and the Linux operating system. All of this and more is covered while having a high emphasis on not damaging the RPi’s when building your circuits.
+<span class="img-missing">Image not preserved: Raspberry Pi Computer</span>The book isn’t designed to hold your hand all the way through a pre-defined project but rather to give you the building blocks necessary to create your own. Descriptions and examples are given of how to create various common circuits, setup communications protocols, the Internet of Things (IoT) and an extensive overview of the Raspberry Pi hardware and the Linux operating system. All of this and more is covered while having a high emphasis on not damaging the RPi’s when building your circuits.
 
 The book is fully supported with diagrams, code samples, video tutorials and a companion website with pages for each chapter that extend and further explain each of the topics. The code samples are almost all written in C/C++ so if you are more familiar with Python this may take a bit of getting used to. The other benefit is that all of the code is available on Git making it easy to download directly onto the RPi. The materials required to prototype and follow the examples in the book are all reasonably cheap and readily available.
 
@@ -63,7 +63,7 @@ Chapter 11 discusses some of the potential shortcomings of the Raspberry Pi when
 
 #### PART III – Advanced Interfacing and Interaction
 
-![Raspberry Pi Pool Monitor Final Installation Wiring](/images/uploads/2016/06/Hydropi-Final-Install-Close-Up-150x150.jpg)Chapter 12 explains the idea of the Internet of Things (IoT) with relation to the Pi by configuring the Pi as a webserver and integrating this with Platform as a Service (PaaS) large scale frameworks such as ThinkSpeak and IBM Bluemix
+<span class="img-missing">Image not preserved: Raspberry Pi Pool Monitor Final Installation Wiring</span>Chapter 12 explains the idea of the Internet of Things (IoT) with relation to the Pi by configuring the Pi as a webserver and integrating this with Platform as a Service (PaaS) large scale frameworks such as ThinkSpeak and IBM Bluemix
 
 Chapter 13 looks at all the various wireless communication that can be used by the Pi covering Bluetooth, Wi-Fi, ZigBee and Near Field Communication (NFC).
 
@@ -81,7 +81,7 @@ With that said there is a great deal to like about this book and the broad range
 
 #### About the Author
 
-**![Dr Derek Molloy](/images/uploads/2016/09/Derek_Molloy_001.jpg)Dr.** **Derek** **Molloy**is a senior lecturer in the School of Electronic Engineering, Faculty of Engineering and Computing, Dublin City University, Ireland.
+**<span class="img-missing">Image not preserved: Dr Derek Molloy</span>Dr.** **Derek** **Molloy**is a senior lecturer in the School of Electronic Engineering, Faculty of Engineering and Computing, Dublin City University, Ireland.
 
 He lectures at undergraduate and postgraduate levels in object-oriented programming with embedded systems, digital and analog electronics, and 3D computer graphics.
 

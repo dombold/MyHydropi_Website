@@ -47,11 +47,11 @@ During the install you will be presented with the following screen asking what t
 
 Next we will need to configure phpMyAdmin to connect the MySQL database. If you have already created a database you can just select Yes and continue, if not then go back to the [Web Server configuration](configure-a-raspberry-pi-web-server) tutorial and install MySQL (MariaDB).
 
-![PHPMyAdmin Config Select Screenshot](/images/uploads/2016/06/PHPMyAdmin-Config-Select.png)
+<span class="img-missing">Image not preserved: PHPMyAdmin Config Select Screenshot</span>
 
 When requested create a password for phpMyAdmin and select “OK”, while it can be the same, to improve the security of the MySQL (MariaDB) server consider a different password, just make sure that you remember what it is.
 
-![PHPMyAdmin Password Screenshot](/images/uploads/2016/06/PHPMyAdmin-Password.png)
+<span class="img-missing">Image not preserved: PHPMyAdmin Password Screenshot</span>
 
 You will now be requested to confirm the password. For security reasons phpMyAdmin will not allow you to login as the root user, to overcome this you will need to create a new user.
 
@@ -125,7 +125,7 @@ You will be presented with a login screen where you enter the user and password 
 
 Once logged in you will be presented with the database management screen shown below.
 
-![PHPMyAdmin Main Page Screenshot](/images/uploads/2016/06/PHPMyAdmin-Main-Page.png)
+<span class="img-missing">Image not preserved: PHPMyAdmin Main Page Screenshot</span>
 
 At this stage phpMyAdmin has been installed successfully and you now have a visual interface to your database, If you would like to learn more about MySQL (MariaDB) and the commands to manage the database then I recommend [TutorialsPoint](https://www.tutorialspoint.com/mariadb/index.htm) who offer a wide range of excellent MariaDB tutorials, all for free.
 

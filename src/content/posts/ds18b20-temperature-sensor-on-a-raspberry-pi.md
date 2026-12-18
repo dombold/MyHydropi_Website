@@ -59,7 +59,7 @@ If all has gone well then your setup should look like the diagram below.
 
 *Note:  The bare metal screening wire does not need to be connected.*
 
-![temperature-sensor-pi-board](/images/uploads/2016/06/temperature-sensor-pi-board.png)
+<span class="img-missing">Image not preserved: temperature-sensor-pi-board</span>
 
 Next, we will need to identify the registered serial number of our sensor, to do this we add the 1-Wire and Thermometer drivers to the RPi.
 
@@ -94,7 +94,7 @@ cat w1_slave
 
 This will print 2 lines with error checking.  In the first line we see that it finishes with the word YES, this indicated that there has been a successful reading.  In the second line, there is a *t=* indicating the temperature in °C.
 
-![temp-sensor-data-file](/images/uploads/2016/06/temp-sensor-data-file.png)
+<span class="img-missing">Image not preserved: temp-sensor-data-file</span>
 
 The temperature sensor is now successfully connected to our Pi so we can start our Python programming. Your code can be written in any simple text editor such as Notepad, however, if you would like something a little more suitable then I would recommend downloading a dedicated code editing program such as [VS Code](http://ninja-ide.org/downloads/).
 
@@ -174,7 +174,7 @@ You now need to save it to your Pi.  If you created your code outside of your
 
 If all has gone well when you run the program your output should look something like this
 
-![Temperature Sensor Output](/images/uploads/2016/06/read-temp.png)
+<span class="img-missing">Image not preserved: Temperature Sensor Output</span>
 
 Note: In the diagram above I have saved my code to /home/pi/Hydropi and I am only printing the result in °C.
 

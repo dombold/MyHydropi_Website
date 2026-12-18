@@ -83,13 +83,13 @@ Using your breadboard perform the following actions
 6. Remove the short from the probe pin to the TX pin
 7. Power cycle the device
 
-![I2C Manual Change Flow Diagram](/images/uploads/2016/06/orp-manual-i2c-config.png)
+<span class="img-missing">Image not preserved: I2C Manual Change Flow Diagram</span>
 
 The device is now I2C mode.
 
 The Pi and ORP circuits are now configured so we can go ahead and connect it all together.
 
-![ORP Sensor to Raspberry Pi Circuit](/images/uploads/2016/06/orp-cct-pic.png)
+<span class="img-missing">Image not preserved: ORP Sensor to Raspberry Pi Circuit</span>
 
 Assuming that all of the parts are now mounted on your breadboard
 
@@ -99,8 +99,8 @@ Assuming that all of the parts are now mounted on your breadboard
 
 **Note:** Do Not Use jumper wires for these connections or your readings will not be accurate.
 
-![ORP Sensor Correct Connection](/images/uploads/2016/06/ORP-Circuit-Connection-OK.png)  
-![ORP Sensor Incorrect Connection](/images/uploads/2016/06/ORP-Circuit-Connection-Not-OK.png)
+<span class="img-missing">Image not preserved: ORP Sensor Correct Connection</span>  
+<span class="img-missing">Image not preserved: ORP Sensor Incorrect Connection</span>
 
 - The PRB and PGND pins should be connected via your breadboard to the center and shield pins of your BNC connector.
 - Finally, power your ORP circuit by connecting the Vcc pin to the +3.3V pin.

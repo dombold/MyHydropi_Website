@@ -144,7 +144,7 @@ This will show you the current date and time, click refresh on your browser to c
 
 ## Install the MySQL (MariaDB) Database
 
-[![Maria Database Logo](/images/uploads/2019/07/mariadb-150x150.png)](https://mariadb.org/)
+[<span class="img-missing">Image not preserved: Maria Database Logo</span>](https://mariadb.org/)
 
 MariaDB is a community-developed fork of the MySQL relational database management system and provides us with an open-source database package to store any information required for your website and is used with many websites on the internet today.  To add this capability to our Pi we again need to load a couple of packages.
 

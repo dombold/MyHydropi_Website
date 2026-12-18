@@ -63,7 +63,7 @@ The Pi 3.3V supply was designed to supply a current of 3mA per GPIO pin. If you
 
 A better solution is to use a Field Effect Transistor (FET) as a switch to turn on the LED. We can take the existing circuit and add the FET by connecting the Drain to the -ve leg of the LED, connect the Gate to GPIO pin 17 and connect the source back to Ground. This will allow us to apply a voltage to the gate of the FET which will close the connection between the Drain and Source and allow current to flow through the LED. The advantage of this is that the FET draws almost no current from the Pi’s GPIO pin to achieve this.
 
-![BS270 FET Pin Out](/images/uploads/2019/08/bs270_fet_pins.png)
+<span class="img-missing">Image not preserved: BS270 FET Pin Out</span>
 
 ![Raspberry Pi with FET](/images/uploads/2016/10/Simple-LED-Circuit-with-FET.png)
 

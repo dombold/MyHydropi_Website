@@ -32,7 +32,7 @@ Pictured above is the Black Ice version but the Zebra case is available in a ran
 
 ## 3. Zebra Zero Plus Black Ice Plus Breadboard
 
-![Zebra Black Ice Raspberry Pi case with integrated breadboard](/images/uploads/2017/05/c4labs_zebra_black_ice_raspberry_pi_zero_case_with_breadboard-e1494563146604.jpg)
+<span class="img-missing">Image not preserved: Zebra Black Ice Raspberry Pi case with integrated breadboard</span>
 If you do a lot of prototyping with your Pi Zero then you should definitely consider the Zebra Zero Plus with a built in breadboard. There has really been a lot of attention to detail with the design of this enclosure, the clear top and wood bottom provide a clear view of the board while maintaining a low profile, conveniently all of the ports are accessible with this case.
 The design of this case allows for a straight or angled GPIO header to be installed with the ability to plug in a full cable connector on either side of the case. C4 labs have changed the style of the nuts that they provide so that if you want to install a HAT or pHAT it can be secured to the nut’s on the opposite side, all this and the case comes with handy basic labels for the GPIO pin connections.
 

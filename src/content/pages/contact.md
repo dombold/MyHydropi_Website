@@ -7,7 +7,7 @@ updated: "2019-05-30"
 
 ## If you have any questions about:
 
-![Head shot of Me in Dubai](/images/uploads/2016/06/Me-in-Dubai.jpg)
+<span class="img-missing">Image not preserved: Head shot of Me in Dubai</span>
 
 - Raspberry Pi’s
 - Python

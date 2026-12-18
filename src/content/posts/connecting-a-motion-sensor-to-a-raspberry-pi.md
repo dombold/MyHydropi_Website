@@ -42,7 +42,7 @@ There are 3 pins on the motion sensor, Ground, Power, and Signal, these are gene
 - Connect the ground pin of the motion sensor to a Ground pin on the Pi
 - Connect the signal pin of the motion sensor to GPIO pin 17 on the Pi
 
-![Raspberry Pi motion sensor circuit diagram](/images/uploads/2017/02/raspberry-pi-motion-sensor-circuit.png)
+<span class="img-missing">Image not preserved: Raspberry Pi motion sensor circuit diagram</span>
 
 That’s it, 3 simple connections and you’re motion sensor is ready
 
@@ -52,7 +52,7 @@ In order to check that the sensor is working, we’ll add an LED so that we can 
 - Connect the long leg (+ve) of the LED to the other leg of the resistor
 - Connect the short leg (-ve) of the LED to a Ground pin on the Pi
 
-![Raspberry Pi motion sensor with LED circuit diagram](/images/uploads/2017/02/raspberry-pi-motion-sensor-circuit-with-led.png)
+<span class="img-missing">Image not preserved: Raspberry Pi motion sensor with LED circuit diagram</span>
 
 If you’re not too sure on how LED’s should be connected then read my tutorial on [connecting an LED and a Button](/connect-an-led-and-button-to-a-raspberry-pi/), while that article uses a slightly different method to control the LED both techniques to work fine.
 

@@ -73,7 +73,7 @@ mysql> INSERT INTO timer_override (pk, relay_1, relay_2, relay_3, relay_4)
 mysql>SELECT * FROM timer_override;
 ```
 
-![MySQL Database and Table Summary](/images/uploads/2016/07/mysql_output.png)
+<span class="img-missing">Image not preserved: MySQL Database and Table Summary</span>
 
 Using the same process we now need to add a table for the timers, this table will contain the start (activate) and stop (deactivate) times for the first relay.
 

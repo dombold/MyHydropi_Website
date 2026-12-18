@@ -14,7 +14,7 @@ Do you have a hobby or interest that you would like to share with the world? The
 
 I’ve always enjoyed learning new things and this blog allows me to help people, get great ideas and engage in interesting conversations with others who also enjoy the same thing.
 
-[![Man holding sign with blog written on it](/images/uploads/2017/03/man-holding-blog-sign.jpg)](wp-content/uploads/2017/03/man-holding-blog-sign.jpg)People and companies choose to write blogs for a range of reasons, if you are running a business then you might start a blog with the aim of achieving some of the following:
+[<span class="img-missing">Image not preserved: Man holding sign with blog written on it</span>](wp-content/uploads/2017/03/man-holding-blog-sign.jpg)People and companies choose to write blogs for a range of reasons, if you are running a business then you might start a blog with the aim of achieving some of the following:
 
 - Attracting an Audience
 - Establishing Authority
@@ -47,7 +47,7 @@ The path that I eventually took after a lot of research was with [Wealthy Affili
 
 The big difference between this company and others that I came across is their focus is on teaching you to create websites that first and foremost help people, with the idea that affiliate income will come from the trust that is gained by first providing people with engaging, useful content. They are definitely not promoting a “Get Rich Quick Scheme”, creating a great blog takes time and effort.
 
-[![Wealthy Affiliate sign up page screen capture](/images/uploads/2017/03/wa-login-screen.jpg)](wp-content/uploads/2017/03/wa-login-screen.jpg)
+[<span class="img-missing">Image not preserved: Wealthy Affiliate sign up page screen capture</span>](wp-content/uploads/2017/03/wa-login-screen.jpg)
 
 The first thing that I noticed when I signed up is that they really practice what they preach, to become a starter member all you need is an email address and a name, that’s it. Once you become a starter member for the first 7 days you have full access to all the beginner training, recordings of the live webinars, live help and the ability to create 2 real websites on the [SiteRubix](https://siterubix.com/?a_aid=ca56fd24) platform. This should be more than enough for you to get started and discover if blogging is for you.
 
@@ -82,7 +82,7 @@ To me the biggest benefit of going premium was the access to the Live Chat, Blog
 
 Members are also encouraged to share their solutions by creating their own training modules so what you can learn at Wealthy Affiliate is constantly being expanded and kept up to date.
 
-[![Wealthy Affiliate live webinar screen capture](/images/uploads/2017/03/wa-live-training.jpg)](wp-content/uploads/2017/03/wa-live-training.jpg)
+[<span class="img-missing">Image not preserved: Wealthy Affiliate live webinar screen capture</span>](wp-content/uploads/2017/03/wa-live-training.jpg)
 
 Another great benefit that I found is the weekly live training webinars that cover a wide variety of topics, these are given in an “over the shoulder” walk through style that allows you to watch an expert in the field actually go through how to perform a huge range of things related to your website, this is one of the main reasons that I am still a member of Wealthy Affiliate.
 

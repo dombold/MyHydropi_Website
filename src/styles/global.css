@@ -125,3 +125,15 @@ code, pre { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consol
 @media (prefers-reduced-motion: reduce) {
   .card, .card:hover { transition: none; transform: none; }
 }
+
+/* Placeholder for images the Internet Archive never saved. */
+.img-missing {
+  display: block;
+  margin: 1rem 0;
+  padding: 0.6rem 0.9rem;
+  border: 1px dashed currentColor;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-style: italic;
+  opacity: 0.7;
+}

@@ -44,13 +44,13 @@ Setting up your Pi with Cayenne is surprising easy can be achieved in just a cou
 - Head on over to the [myDevices](https://mydevices.com/) website and select the “Sign Up Free” button in the top right corner.
 - Once you have entered your information and logged in you will be asked to select what kind of device you are using, select the Raspberry Pi
 
-![cayenne_login_screen](/images/uploads/2016/12/cayenne_login_screen-400x284.png)
+<span class="img-missing">Image not preserved: cayenne_login_screen</span>
 
-![cayenne_chose_processor](/images/uploads/2016/12/cayenne_chose_processor-400x284.png)
+<span class="img-missing">Image not preserved: cayenne_chose_processor</span>
 
-![cayenne_connect_raspberry_pi](/images/uploads/2016/12/cayenne_connect_raspberry_pi-400x284.png)
+<span class="img-missing">Image not preserved: cayenne_connect_raspberry_pi</span>
 
-![cayenne_load_raspberry_pi](/images/uploads/2016/12/cayenne_load_raspberry_pi-400x284.png)
+<span class="img-missing">Image not preserved: cayenne_load_raspberry_pi</span>
 
 - You will now be presented with a screen that shows the 2 ways that you can connect your Pi, in this case, I will assume that you are using the SSH technique. Log into your Pi and execute the following 2 commands.
 
@@ -63,11 +63,11 @@ sudo bash rpi_xxxxxxxxxx.sh -
 
 This will load the cayenne agent onto your Pi and perform a restart. After the restart, your Cayenne webpage should now update and you will see your connected Pi and a basic dashboard showing some data from the board.
 
-![Cayenne Initial Raspberry Pi Dashboard](/images/uploads/2016/12/cayenne_initial_raspberry_-pi_dashboard-1080x327.png)
+<span class="img-missing">Image not preserved: Cayenne Initial Raspberry Pi Dashboard</span>
 
 ## Adding a DS18B20 Temperature Sensor
 
-Now that we have our Pi connected to Cayenne we can go ahead and add a temperature sensor, the first thing that we need to do is build the DS18B20 circuit on a breadboard and connect it to the Pi. If you are not too sure how to do this then read my article on [connecting a temperature sensor](ds18b20-temperature-sensor-on-a-raspberry-pi),  this will show you how to –![Raspberry Pi DS18B20 Temperature Sensor Circuit](/images/uploads/2016/12/DS18B20_temperature_circuit_2.png)
+Now that we have our Pi connected to Cayenne we can go ahead and add a temperature sensor, the first thing that we need to do is build the DS18B20 circuit on a breadboard and connect it to the Pi. If you are not too sure how to do this then read my article on [connecting a temperature sensor](ds18b20-temperature-sensor-on-a-raspberry-pi),  this will show you how to –<span class="img-missing">Image not preserved: Raspberry Pi DS18B20 Temperature Sensor Circuit</span>
 
 1. connect the circuit
 2. setup 1-wire connectivity
@@ -77,7 +77,7 @@ Make sure that you have de-powered the Pi before making any circuit connections.
 
 When you have powered up the Pi again the temperature sensor should now be visible on your Cayenne dashboard, if it isn’t then you can add it manually by performing the following actions
 
-[![Cayenne Add Temperature Sensor Screen](/images/uploads/2016/12/cayenne_add_temperature_sensor-1080x411.png)](wp-content/uploads/2016/12/cayenne_add_temperature_sensor.png)
+[<span class="img-missing">Image not preserved: Cayenne Add Temperature Sensor Screen</span>](wp-content/uploads/2016/12/cayenne_add_temperature_sensor.png)
 
 1. Select the “Add New” drop-down menu in the upper left corner of the dashboard
 2. Select “Device/Widget”
@@ -85,19 +85,19 @@ When you have powered up the Pi again the temperature sensor should now be visib
 4. Select the DS18B20 temperature from the list of supported sensors
 5. Enter the device slave value (eg. 28-031674a9e9ff) in the box on the right-hand side
 
-![Cayenne Temperature Sensor Setup Screen](/images/uploads/2016/12/cayenne_temperature_sensor_screen.png)
+<span class="img-missing">Image not preserved: Cayenne Temperature Sensor Setup Screen</span>
 
 You can change the settings by clicking on the gear icon for the sensor, in the popup you can make changes to personalize and identify the sensor by changing its name, the number of decimal places and the measurement unit, be it Fahrenheit, Celsius or Kelvin.  The other option that you have is whether to display the result as a value, gauge or graph. When presenting your data as a graph you also have the option to view and download a range of preset values or set up your own custom time frame.
 
-![Cayenne Temperature Value Screen](/images/uploads/2016/12/cayenne_temperature_value.png)
+<span class="img-missing">Image not preserved: Cayenne Temperature Value Screen</span>
 
 **Value**
 
-![Cayenne Temperature Gauge](/images/uploads/2016/12/cayenne_temperature_gauge.png)
+<span class="img-missing">Image not preserved: Cayenne Temperature Gauge</span>
 
 Gauge
 
-![Cayenne Temperature Graph](/images/uploads/2016/12/cayenne_temperature_graph.png)
+<span class="img-missing">Image not preserved: Cayenne Temperature Graph</span>
 
 Graph
 
@@ -105,7 +105,7 @@ Graph
 
 Cabling an LED and switch to the Raspberry Pi and adding it to Cayenne is very easy to accomplish, first we need to create a simple circuit, if you haven’t connected anything to the GPIO ports of your Pi before then have a look at this tutorial for [connecting an LED and a Button to your Pi](connect-an-led-and-button-to-a-raspberry-pi) for some background on what is involved. In this example, I will use a simpler circuit with just an LED, switch and resistor as shown below.
 
-- ![Raspberry Pi LED circuit with Switch](/images/uploads/2016/12/simple_led_circuit_with_switch.png)Connect a 330Ω resistor to GPIO port 17
+- <span class="img-missing">Image not preserved: Raspberry Pi LED circuit with Switch</span>Connect a 330Ω resistor to GPIO port 17
 - Connect the +ve (long) leg of the LED to the resistor
 - Connect the -ve (short) leg of the LED to ground
 - Connect the 3.3V output through the switch to GPIO port 27
@@ -125,7 +125,7 @@ From the right-hand side entry boxes
 - Select an Icon
 - Select “Add Actuator”
 
-![Cayenne Add Actuator Screen](/images/uploads/2016/12/cayenne-_add_actuator-1080x457.png)
+<span class="img-missing">Image not preserved: Cayenne Add Actuator Screen</span>
 
 Repeat the process to create a “Digital Input” for the switch –
 
@@ -143,7 +143,7 @@ From the right-hand side entry boxes
 
 Now select your Raspberry Pi from the left-hand menu to return to the dashboard, you will now have a clickable button that will turn the LED on and off and a digital input showing the current state of the switch.
 
-![Cayenne Final Dashboard Screen](/images/uploads/2016/12/cayenne_final_dashboard.png)
+<span class="img-missing">Image not preserved: Cayenne Final Dashboard Screen</span>
 
 ## Creating Triggers/Events/Alerts
 
@@ -160,13 +160,13 @@ First, we will create a trigger to activate the LED when the temperature sensor 
 - From the “then” box dropdown select the digital output on channel 17 and set to “on”
 - Save trigger
 
-![Cayenne set temperature trigger](/images/uploads/2016/12/cayenne_set_temperature_trigger-1080x397.png)
+<span class="img-missing">Image not preserved: Cayenne set temperature trigger</span>
 
 Repeat the process to turn the LED off when the temperature reaches 25°C by setting the temperature value and selecting the “Temperature Above” option, also set the digital output on channel 17 to “off”. Once both of these triggers are set you will see that the LED will turn on and off according to the current temperature.
 
 To create the switch trigger you first need to disable the temperature triggers so that there are no conflicts, this can be done by clicking the green slide switch on the right-hand side of your triggers page. Repeat the above steps but this time rather than selecting the temperature sensor in the “If” section as the trigger, choose the “Digital Input” on channel 27 and set it so that when it is on the LED is also on. You have now created a simple manual switch digital input trigger.
 
-![Cayenne Triggers Screen](/images/uploads/2016/12/cayenne_triggers_screen-1080x514.png)
+<span class="img-missing">Image not preserved: Cayenne Triggers Screen</span>
 
 It is also possible to add “Events”, these are basically time and date based triggers so that you can set actions to occur as a one-off or set it up to repeat particular actions on a set schedule. One of the other options is to receive a notification either by email or SMS when certain triggers happen. In the example above rather than turning on the LED when the temperature gets too low we could get Cayenne to send an email to a specified address, by selecting “setup notification” in the “then” box of the triggers page and then entering the required details, of course, by setting up 2 triggers we could also have Cayenne perform both actions for us.
 
@@ -174,7 +174,7 @@ It is also possible to add “Events”, these are basically time and date based
 
 In the event that you have several Pi’s connected to Cayenne or if you are running a wide range of sensors and outputs, you may find that the main dashboard becomes quite cluttered, if that the case then it may be advantageous to set up different project dashboards.  This is quite easy to accomplish by selecting the “add project” button at the top left-hand side of the screen, Give your project a name and this will create a new blank dashboard, from here you can drag and drop the particular devices that you require from the left-hand side menu.
 
-![Cayenne Project Dashboard](/images/uploads/2016/12/cayenne_project_dashboard.png)
+<span class="img-missing">Image not preserved: Cayenne Project Dashboard</span>
 
 ## Conclusion
 

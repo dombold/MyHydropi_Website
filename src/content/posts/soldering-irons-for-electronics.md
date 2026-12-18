@@ -18,7 +18,7 @@ The temperature-controlled soldering irons below are what I consider to be for, 
 
 Weller soldering irons for electronics have been a stalwart of the industry since 1945 and have made many high-quality products over that time, they have a great reputation for reliability and are one of the go-to manufacturers for both amateurs and professionals alike.
 
-[![Weller WLC100](/images/uploads/2016/12/Weller-WLC100.jpg)](http://amzn.to/2hkRrhv)
+[<span class="img-missing">Image not preserved: Weller WLC100</span>](http://amzn.to/2hkRrhv)
 
 #### Weller WLC100 40-Watt Soldering Station
 
@@ -34,7 +34,7 @@ The Weller WLC100 is a very convenient tool to use but it can take a longer time
 
 [Buy Now on Amazon](http://amzn.to/2hkRrhv)
 
-[![Weller WES51](/images/uploads/2016/12/Weller-WES51.jpg)](http://amzn.to/2grBBUY)
+[<span class="img-missing">Image not preserved: Weller WES51</span>](http://amzn.to/2grBBUY)
 
 #### Weller WES51 50W Soldering Station
 
@@ -54,7 +54,7 @@ There is a newer digital version of this soldering station, the [Weller WESD51](
 
 Hakko soldering irons for electronics have been around since 1956, their products have been widely used by industry and have a great reputation for quality and reliability. The expansion of their range to include products appropriate for the hobbyist has only seen this reputation grow to where their soldering stations are now some of the most popular in the market.
 
-[![Hakko FX600](/images/uploads/2016/12/Hakko-FX601-02-e1481435583278.jpg)](http://amzn.to/2hcbrF1)
+[<span class="img-missing">Image not preserved: Hakko FX600</span>](http://amzn.to/2hcbrF1)
 
 #### Hakko FX600 67W Adjustable Temperature Controlled Soldering Iron
 
@@ -96,7 +96,7 @@ Overall, the Hakko FX-888D is very easy to use, its temperature recovers quickl
 
 ## ERSA Soldering Station
 
-[![Ersa RDS80](/images/uploads/2016/12/Ersa-RDS80.jpg)](http://amzn.to/2hian2X)
+[<span class="img-missing">Image not preserved: Ersa RDS80</span>](http://amzn.to/2hian2X)
 
 #### ERSA RDS 80, 80W temperature-controlled soldering station
 

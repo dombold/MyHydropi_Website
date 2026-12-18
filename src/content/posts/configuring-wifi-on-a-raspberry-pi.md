@@ -28,23 +28,23 @@ This guide will take you through the steps to set up the WiFi using the deskto
 
 This process assumes that you have completed the [initial setup](/raspberry-pi-initial-setup/) of your Pi and have a keyboard, mouse, monitor and WiFi dongle attached. If you have access to your desktop then there is no need to have an ethernet cable connected. Turn on your Pi and wait for it to boot to the desktop environment then locate the network icon on the top right-hand side of your menu bar.
 
-![Raspberry Pi Network Connection Icon](/images/uploads/2019/06/Network-Icon.png)
+<span class="img-missing">Image not preserved: Raspberry Pi Network Connection Icon</span>
 
 Click on the icon to see a list of available WiFi networks.
 
-![Raspberry Pi Select Wifi](/images/uploads/2019/06/Select-WiFi.png)
+<span class="img-missing">Image not preserved: Raspberry Pi Select Wifi</span>
 
 Select your network and you will be presented with a popup requesting your router password (This can normally be found on the back of your router).
 
-![Raspberry Pi Enter Wifi Password](/images/uploads/2019/06/Enter-Password.png)
+<span class="img-missing">Image not preserved: Raspberry Pi Enter Wifi Password</span>
 
 Enter your password and you should now see your network icon change to a WiFi icon.
 
-![Raspberry Pi Wifi Symbol](/images/uploads/2019/06/Wifi-Symbol.png)
+<span class="img-missing">Image not preserved: Raspberry Pi Wifi Symbol</span>
 
 Your RPi should now be connected to your Wifi network, click on the Wifi icon to confirm that the green tick is on the WiFi network that you selected. A further step that you may consider is to set up your WiFi connection with a [static IP address](/set-a-static-ip-address-on-a-raspberry-pi/).
 
-![Raspberry Pi Wifi Network Connected](/images/uploads/2019/06/Wifi-Connected.png)
+<span class="img-missing">Image not preserved: Raspberry Pi Wifi Network Connected</span>
 
 ## Setting up WiFi Using the Command Line Interface (CLI)
 
@@ -54,7 +54,7 @@ You will need to know the IP address of your Pi so you can connect to it, this c
 
 Once your ready connect the USB dongle and reboot the Pi, SSH to the Pi using Putty.
 
-![Putty connection using IP address](/images/uploads/2017/03/putty_ip_address-2.png)
+<span class="img-missing">Image not preserved: Putty connection using IP address</span>
 
 Scan for your WiFi network using the following command.
 
@@ -64,7 +64,7 @@ sudo iwlist wlan0 scan
 
 This command will provide you with the ESSID of your WiFi, again you will need to know the password for your router.
 
-![Check for Wi-Fi](/images/uploads/2016/06/wifi-scan.png)
+<span class="img-missing">Image not preserved: Check for Wi-Fi</span>
 
 Next, we will need to edit the wpa_supplicant.conf file by entering the following command
 
@@ -72,7 +72,7 @@ Next, we will need to edit the wpa_supplicant.conf file by entering the followi
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-![WPA Supplicant File](/images/uploads/2016/06/wpa-supplicant.png)
+<span class="img-missing">Image not preserved: WPA Supplicant File</span>
 
 Go to the bottom of this file and enter the following statement including your ESSID and password
 
@@ -88,7 +88,7 @@ key_mgmt=WPA-PSK
 
 Ensure that you include the double quotes.
 
-![Contents of WPA Supplicant file](/images/uploads/2019/06/wpa_supplicant_file.jpg)
+<span class="img-missing">Image not preserved: Contents of WPA Supplicant file</span>
 
 In order to exit and save the file with the same name, press CTRL+X and then Y and finally hit enter. Shutdown the Pi.
 
@@ -107,7 +107,7 @@ iwconfig
 
 The first command will provide you with the current IP address while the second is more wireless specific and shows SSID, frequency, power, link quality, etc. If the Link Quality reads 0/70, then the WiFi adapter didn’t get connected properly.
 
-![Output of ifconfig and iwconfig commands](/images/uploads/2019/06/Wifi_Config_Print.jpg)
+<span class="img-missing">Image not preserved: Output of ifconfig and iwconfig commands</span>
 
 If for any reason you want to activate/deactivate the WiFi capabilities of the Pi then the following two commands can be used.
 

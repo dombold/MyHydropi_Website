@@ -8,7 +8,7 @@ hero: "/images/uploads/2016/06/raspberry-pi-logo.png"
 heroAlt: "Top Half of Raspberry Pi Logo"
 ---
 
-![Raspberry Pi Computer](/images/uploads/2016/06/Raspberry_Pi_Sample.jpg)If you’re new to the world of Raspberry Pi Computers then I suggest that you head over to the [Raspberry Pi Foundation](http://www.raspberrypi.org) and familiarize yourself with who they are and what they do.  With millions of these little microcomputers out in the wild, there is a wealth of information available and a very strong community. There are several versions of the Raspberry Pi available so if you want a quick overview head [here](/what-is-a-raspberry-pi/) first.
+<span class="img-missing">Image not preserved: Raspberry Pi Computer</span>If you’re new to the world of Raspberry Pi Computers then I suggest that you head over to the [Raspberry Pi Foundation](http://www.raspberrypi.org) and familiarize yourself with who they are and what they do.  With millions of these little microcomputers out in the wild, there is a wealth of information available and a very strong community. There are several versions of the Raspberry Pi available so if you want a quick overview head [here](/what-is-a-raspberry-pi/) first.
 
 When it comes to the operating system there are many options available from both the Foundation and 3rd party providers, for the purposes of this tutorial I will show you how to install the Raspbian OS using both the NOOBs (New Out Of the Box) operating system installer and directly from a Raspbian Image file along with some optional configuration settings to enable further functionality and remote (headless) access.
 
@@ -47,15 +47,15 @@ From here you will need to copy the NOOBS files from your local directory to an 
 
 Insert your SD card into your PC and then if required launch the SD Formatter, select the SD drive to format, add a volume label (optional) and then select “Format” as shown below.
 
-![SD Formatter Screen Shot](/images/uploads/2019/06/SD_Formatter.jpg)
+<span class="img-missing">Image not preserved: SD Formatter Screen Shot</span>
 
 Once the SD card is formatted and the NOOBS files unzipped Drag and Drop the NOOBs files to your SD card drive, once this is completed safely remove the SD card from your PC and insert it into your Raspberry Pi.
 
 We are now ready to do the first boot of the Raspberry Pi, with the SD card installed, connect your USB keyboard, USB mouse (or insert wireless dongle) and monitor cables, finally plug in the USB power cable to start the boot process. Shown below are the connections for the Raspberry Pi 2/3 and the Raspberry Pi 4.
 
-![Raspberry Pi 4](/images/uploads/2019/07/Raspberry-Pi-4.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi 4</span>
 
-![Pi with ports labelled](/images/uploads/2019/06/Pi-with-ports-labelled.png)
+<span class="img-missing">Image not preserved: Pi with ports labelled</span>
 
 With the monitor connected and after powering up you should be presented with the NOOBs operating system menu, from the choices select the checkbox for “Raspbian Full” then select install and confirm.
 
@@ -63,11 +63,11 @@ With the monitor connected and after powering up you should be presented with th
 
 Once Raspbian is installed, select “OK”, the system will reboot and present the configuration menu, Select “Next”.
 
-![Raspberry Pi Raspian initial config screen ](/images/uploads/2019/06/Raspberry-Pi-Config-Screen-1.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian initial config screen</span>
 
 Set your Country, Language, Timezone and Keyboard type.
 
-![Raspberry Pi Raspian initial set country config screen](/images/uploads/2019/07/Raspberry-Pi-Set-Country.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian initial set country config screen</span>
 
 Next change your password, the default user and password that comes with Raspbian is
 
@@ -81,15 +81,15 @@ it is recommended that you change the default password for security reasons.
 
 The next step is to set up your screen size, if there is currently a black border around the Pi desktop select the checkbox and the OS will resize the screen when the Pi is rebooted.
 
-![Raspberry Pi Raspian screen size setup](/images/uploads/2019/06/Raspberry-Pi-Screen-Size.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian screen size setup</span>
 
 If you want to connect to your Wi-Fi network and it is detected by the Pi,  choose your network and select “Next”, if you don’t have a Wi-Fi network or you don’t want to connect at this time select “Skip”.
 
-![Raspberry Pi Select Wi-Fi Screen](/images/uploads/2019/06/Raspberry-Pi-Select-WiFi.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Select Wi-Fi Screen</span>
 
 Enter your Wi-Fi network password
 
-![Raspberry Pi Raspian Wi-Fi config screen ](/images/uploads/2019/06/Raspberry-Pi-Wifi-Password-1.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian Wi-Fi config screen</span>
 
 ![Raspberry Pi Raspian Wi-Fi connecting screen ](/images/uploads/2019/06/Raspberry-Pi-Wifi-Password-2.jpg)
 
@@ -99,13 +99,13 @@ Finally, we will update the operating system and application software by selecti
 
 Despite downloading the operating system directly from the Raspberry Pi Foundation there are constant updates taking place over time. It is highly recommended that you update the software at this time as there may be important security patches included. If you don’t want to update at this time select “Skip”.
 
-![Raspberry Pi Update Software 1](/images/uploads/2019/06/Raspberry-Pi-Update-Software-1.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Update Software 1</span>
 
-![Raspberry Pi Update Software 2](/images/uploads/2019/06/Raspberry-Pi-Update-Software-2.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Update Software 2</span>
 
-![Raspberry Pi Update Software 3](/images/uploads/2019/06/Raspberry-Pi-Update-Software-3.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Update Software 3</span>
 
-![Raspberry Pi Setup Complete](/images/uploads/2019/06/Raspberry-Pi-Setup-Complete.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Setup Complete</span>
 
 **Note:** The update can take a while.
 
@@ -121,7 +121,7 @@ If you need to format your SD card first then download the [SD Formatter](https:
 
 Insert your SD card into your PC and then if required launch the SD Formatter, select the SD drive to format, add a volume label (optional) and then select “Format” as shown below.
 
-![SD Formatter Screen Shot](/images/uploads/2019/06/SD_Formatter.jpg)
+<span class="img-missing">Image not preserved: SD Formatter Screen Shot</span>
 
 Once the SD card is formatted you need to write the downloaded Raspbian image files to the SD card, this can not be done using drag and drop.
 
@@ -129,35 +129,35 @@ You will need an image writing tool to install the image onto the card, for this
 
 Once installed select the downloaded Raspbian zip file from your PC (Etcher can handle .zip or .img files so there is no need to unzip the file downloaded from the Raspberry Pi Foundation).
 
-![Etcher Select Image Screen](/images/uploads/2019/06/Etcher-Select-Image.jpg)
+<span class="img-missing">Image not preserved: Etcher Select Image Screen</span>
 
 Next, if not automatically detected, select the SD card drive you want the image loaded onto.
 
-![Etcher Select Drive Screen](/images/uploads/2019/06/Etcher-Select-Drive.jpg)
+<span class="img-missing">Image not preserved: Etcher Select Drive Screen</span>
 
 Finally, select “Flash!”, once flashed Etcher will then validate the image and finish writing the image.
 
-![Etcher Flashing Image](/images/uploads/2019/06/Etcher-Flashing-Image.jpg)
+<span class="img-missing">Image not preserved: Etcher Flashing Image</span>
 
-![Etcher Validating Image](/images/uploads/2019/06/Etcher-Validating-Image.jpg)
+<span class="img-missing">Image not preserved: Etcher Validating Image</span>
 
-![Etcher Flashing Complete](/images/uploads/2019/06/Etcher-Flashing-Complete.jpg)
+<span class="img-missing">Image not preserved: Etcher Flashing Complete</span>
 
 Once you have flashed the SD card successfully, a popup from Windows may appear trying to reformat the unknown file partition you have created, **DO NOT FORMAT THE PARTITION**, select ‘Cancel’.
 
 We are now ready to do the first boot of the Raspberry Pi, with the SD card installed connect your USB keyboard, USB mouse (or insert wireless dongle) and monitor cables, finally plug in the USB power cable to start the boot process.
 
-![Raspberry Pi 4](/images/uploads/2019/07/Raspberry-Pi-4.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi 4</span>
 
-![Pi with ports labelled](/images/uploads/2019/06/Pi-with-ports-labelled.png)
+<span class="img-missing">Image not preserved: Pi with ports labelled</span>
 
 With the monitor connected and after powering up you should be presented with the Raspbian configuration menu, Select “Next”.
 
-![Raspberry Pi Raspian initial config screen ](/images/uploads/2019/06/Raspberry-Pi-Config-Screen-1.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian initial config screen</span>
 
 Set your Country, Language, Timezone and Keyboard type.
 
-![Raspberry Pi Raspian initial set country config screen](/images/uploads/2019/07/Raspberry-Pi-Set-Country.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian initial set country config screen</span>
 
 Next change your password, the default user and password that comes with Raspbian is
 
@@ -171,15 +171,15 @@ it is recommended that you change the default password for security reasons.
 
 The next step is to set up your screen size, if there is currently a black border around the Pi desktop select the checkbox and the OS will resize the screen when the Pi is rebooted.
 
-![Raspberry Pi Raspian screen size setup](/images/uploads/2019/06/Raspberry-Pi-Screen-Size.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian screen size setup</span>
 
 If you want to connect to your Wi-Fi network and it is detected by the Pi,  choose your network and select “Next”, if you don’t have a Wi-Fi network or you don’t want to connect at this time select “Skip”.
 
-![Raspberry Pi Select Wi-Fi Screen](/images/uploads/2019/06/Raspberry-Pi-Select-WiFi.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Select Wi-Fi Screen</span>
 
 Enter your Wi-Fi network password
 
-![Raspberry Pi Raspian Wi-Fi config screen ](/images/uploads/2019/06/Raspberry-Pi-Wifi-Password-1.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Raspian Wi-Fi config screen</span>
 
 ![Raspberry Pi Raspian Wi-Fi connecting screen ](/images/uploads/2019/06/Raspberry-Pi-Wifi-Password-2.jpg)
 
@@ -189,13 +189,13 @@ Finally, we will update the operating system and application software by selecti
 
 Despite downloading the operating system directly from the Raspberry Pi Foundation there are constant updates taking place over time. It is highly recommended that you update the software at this time as there may be important security patches included. If you don’t want to update at this time select “Skip”.
 
-![Raspberry Pi Update Software 1](/images/uploads/2019/06/Raspberry-Pi-Update-Software-1.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Update Software 1</span>
 
-![Raspberry Pi Update Software 2](/images/uploads/2019/06/Raspberry-Pi-Update-Software-2.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Update Software 2</span>
 
-![Raspberry Pi Update Software 3](/images/uploads/2019/06/Raspberry-Pi-Update-Software-3.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Update Software 3</span>
 
-![Raspberry Pi Setup Complete](/images/uploads/2019/06/Raspberry-Pi-Setup-Complete.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Setup Complete</span>
 
 **Note:** The update can take a while.
 
@@ -209,11 +209,11 @@ Once Raspbian is running further configuration settings are available as well as
 
 Once you have started you Pi and are presented with the desktop select the “Raspberry” icon from the top left menu, select “Preferences” and then “Raspberry Pi Configuration”.
 
-![Raspberry Pi Config Menu](/images/uploads/2019/06/Raspberry-Pi-Config-Menu.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Config Menu</span>
 
 This will open the Raspberry Pi configuration menu, the menu contains 4 tabs, System, Interfaces, Performance, and Localisation.
 
-![Raspberry Pi System Tab](/images/uploads/2019/06/Raspberry-Pi-System-Tab.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi System Tab</span>
 
 From the System tab, you can
 
@@ -227,15 +227,15 @@ From the System tab, you can
 - Enable and Disable Overscan (to fix screen resolution issues)
 - Enable and Disable Pixel Doubling (magnifies everything on the screen by a factor of 2)
 
-![Raspberry Pi Interfaces Tab](/images/uploads/2019/06/Raspberry-Pi-Interface-Tab.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Interfaces Tab</span>
 
 The Interfaces tab allows you to increase the functionality of your Raspberry Pi depending on the projects that you are attempting, for example, if you want to enable remote access to your Pi then you need to enable “SSH” or if you plan on connecting a Pi Camera then enabling the camera software would be configured here.
 
-![Raspberry Pi Performance Tab](/images/uploads/2019/06/Raspberry-Pi-Performance-Tab.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Performance Tab</span>
 
 The Performance tab allows you to Overclock the Pi (If Available) and increase the Memory to the GPU (Graphical Processor Unit) to improve the image performance.
 
-![Raspberry Pi Localisation Tab](/images/uploads/2019/06/Raspberry-Pi-Localisation-Tab.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Localisation Tab</span>
 
 Finally, the Localisation tab allows you to reconfigure many of the location settings that were made during the initial setup.
 
@@ -251,7 +251,7 @@ If you need to format your SD card first then download the [SD Formatter](https:
 
 Insert your SD card into your PC and then if required launch the SD Formatter, select the SD drive to format, add a volume label (optional) and then select “Format” as shown below.
 
-![SD Formatter Screen Shot](/images/uploads/2019/06/SD_Formatter.jpg)
+<span class="img-missing">Image not preserved: SD Formatter Screen Shot</span>
 
 Once the SD card is formatted you need to write the downloaded Raspbian image files to the SD card, this can not be done using drag and drop.
 
@@ -259,19 +259,19 @@ You will need an image writing tool to install the image onto the card, for this
 
 Once installed select the downloaded Raspbian zip file from your PC (Etcher can handle .zip or .img files so there is no need to unzip the file downloaded from the Raspberry Pi Foundation).
 
-![Etcher Select Image Screen](/images/uploads/2019/06/Etcher-Select-Image.jpg)
+<span class="img-missing">Image not preserved: Etcher Select Image Screen</span>
 
 Next, if not automatically detected, select the SD card drive you want the image loaded onto.
 
-![Etcher Select Drive Screen](/images/uploads/2019/06/Etcher-Select-Drive.jpg)
+<span class="img-missing">Image not preserved: Etcher Select Drive Screen</span>
 
 Finally, select “Flash!”, once flashed Etcher will then validate the image and finish writing the image.
 
-![Etcher Flashing Image](/images/uploads/2019/06/Etcher-Flashing-Image.jpg)
+<span class="img-missing">Image not preserved: Etcher Flashing Image</span>
 
-![Etcher Validating Image](/images/uploads/2019/06/Etcher-Validating-Image.jpg)
+<span class="img-missing">Image not preserved: Etcher Validating Image</span>
 
-![Etcher Flashing Complete](/images/uploads/2019/06/Etcher-Flashing-Complete.jpg)
+<span class="img-missing">Image not preserved: Etcher Flashing Complete</span>
 
 **Note:**Flashing the MicroSD card may take some time.
 
@@ -291,13 +291,13 @@ You will need to know the IP address of your Pi so you can connect to it, this c
 
 Finally, you will need some communications software to access your Pi from your PC. A free piece of communications software that you can use is [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html), it is available for both Windows and Mac. Follow the installation instructions and then open the program.
 
-![Putty login screenshot](/images/uploads/2016/04/Putty-Login-Screen.png)
+<span class="img-missing">Image not preserved: Putty login screenshot</span>
 
 In Putty enter the IP address of your Pi, select port 22 and ensure that the connection type “SSH” is selected, when you have successfully connected to your Pi you will be required to enter your username and password.
 
 You will now be presented with the command prompt *pi@raspberrypi ∼ $*
 
-![Raspberry Pi SSH Login Screen](/images/uploads/2016/04/Raspberry-Pi-SSH-Login-Screen.png)
+<span class="img-missing">Image not preserved: Raspberry Pi SSH Login Screen</span>
 
 To confirm the Raspbian release that has been installed type in the following command and press enter.
 
@@ -313,7 +313,7 @@ sudo raspi-config
 
 You should now be met with the following configuration screen which gives you the ability to configure your Pi with all the same settings that are available from the desktop application.
 
-![Raspi-Config screen](/images/uploads/2019/06/Raspi-Config.jpg)
+<span class="img-missing">Image not preserved: Raspi-Config screen</span>
 
 I would advise that you start by changing the following default settings:
 
@@ -383,21 +383,21 @@ Now that you have the Pi set up and have done all of your initial upgrades its a
 
 To update the software on the Pi, use the “Add / Remove Software” application, this can be found in the Main Menu under “Preferences”.
 
-![Raspberry Pi Add Remove Software Menu Image](/images/uploads/2019/07/Add-Remove-Software-Menu.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Add Remove Software Menu Image</span>
 
 Before you do any updates first refresh the software package list so that it is current.
 
 Click on the “Options” menu in the top left-hand corner and then select “Refresh Package Lists” to update the list of packages.
 
-![Raspberry Pi Refresh Package List Menu Option](/images/uploads/2019/07/Refresh-Package-List-Menu.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Refresh Package List Menu Option</span>
 
-![Raspberry Pi Reading Package List](/images/uploads/2019/07/Refresh-Package-List.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Reading Package List</span>
 
 Once the package list has been updated click on the “Options” menu again and this time select “Check for Updates”, The Package Updater will open and automatically check whether updates are available. It will display any available updates for your software it finds in a list.
 
-![Raspberry Pi Check for Updates Menu Option](/images/uploads/2019/07/Check-for-Updates-Menu.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Check for Updates Menu Option</span>
 
-![Raspberry Pi Package Updater](/images/uploads/2019/07/Package-Updater.jpg)
+<span class="img-missing">Image not preserved: Raspberry Pi Package Updater</span>
 
 Once all the packages have been downloaded, click the “Install Updates” button to complete the process, you may be prompted for authentication, enter your password to continue loading the updates. If required the Pi will reboot to complete the upgrade.
 
@@ -424,7 +424,7 @@ In order to create a disk image, you will need to download [Win32DiskImager](htt
 
 Open Win32DiskImager, shutdown and de-power your Pi, remove the SD Card and insert it into your PC. In the Win 32 Disk Imager window enter a name for your image file ***eg c:\Users\admin\RPI_Images\RPI_Image_Date.img,*** select the SD Card drive that you want to image (normally it’s already set)and then select “Read”.
 
-![Win 32 Disk Imager screen shot](/images/uploads/2019/06/Win-32-Disk-Imager.jpg)
+<span class="img-missing">Image not preserved: Win 32 Disk Imager screen shot</span>
 
 **Caution:** The Win32DiskImager can also write images to disk so just be careful not to select the “Write” option, in this process however it should be greyed out.
 

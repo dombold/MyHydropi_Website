@@ -23,7 +23,7 @@ The currently available full size versions of the Raspberry Pi are the A+, 2B+, 
 
 #### Raspberry Pi A+
 
-[![Raspberry Pi A Plus Top View](/images/uploads/2016/06/Raspberry_Pi_A.jpg)](https://commons.wikimedia.org/w/index.php?curid=38863877)This is a very light weight version of the Pi, the A+ version is only really suitable for projects that do not require a lot of processing power.  It’s benefits are that it is smaller in size and lower cost.
+[<span class="img-missing">Image not preserved: Raspberry Pi A Plus Top View</span>](https://commons.wikimedia.org/w/index.php?curid=38863877)This is a very light weight version of the Pi, the A+ version is only really suitable for projects that do not require a lot of processing power.  It’s benefits are that it is smaller in size and lower cost.
 
 **Specifications:**
 

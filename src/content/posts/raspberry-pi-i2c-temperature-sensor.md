@@ -77,13 +77,13 @@ Using your breadboard perform the following actions
 - Remove the short from the probe pin to the TX pin
 - Power cycle the device
 
-![Atlas Scientific Temperature sensor I2C Manual Change Flow Diagram](/images/uploads/2016/07/temp-manual-i2c-config.png)
+<span class="img-missing">Image not preserved: Atlas Scientific Temperature sensor I2C Manual Change Flow Diagram</span>
 
 The device is now I2C mode.
 
 The Pi and temperature circuit are now configured so we can go ahead and connect it all together
 
-![Atlas Scientific Temperature Sensor to Raspberry Pi Circuit diagram](/images/uploads/2016/07/temp-cct-pic.png)
+<span class="img-missing">Image not preserved: Atlas Scientific Temperature Sensor to Raspberry Pi Circuit diagram</span>
 
 Assuming that all of the parts are now mounted on your breadboard
 
@@ -91,8 +91,8 @@ Assuming that all of the parts are now mounted on your breadboard
 - Connect the TX(SDA) pin to GPIO pin 2.
 - Connect the RX(SCL) pin to GPIO pin 3.
 
-**Note:** Do Not Use jumper wires for these connections or your readings will not be accurate.![Atlas Scientific Temperature Sensor Correct Connection](/images/uploads/2016/07/Temp-Circuit-Connection-OK-e1468739024418.png)  
- ![Atlas Scientific Temperture Sensor Incorrect Connection](/images/uploads/2016/07/Temp-Circuit-Connection-NotOK.png)
+**Note:** Do Not Use jumper wires for these connections or your readings will not be accurate.<span class="img-missing">Image not preserved: Atlas Scientific Temperature Sensor Correct Connection</span>  
+ <span class="img-missing">Image not preserved: Atlas Scientific Temperture Sensor Incorrect Connection</span>
 
 - The PRB and PGND pins should be connected via your breadboard to the center and shield pins of your BNC connector.
 - Finally, power your temperature circuit by connecting the Vcc pin to the +3.3V pin.
@@ -105,7 +105,7 @@ i2cdetect -y 1
 
 you should see the following response, if not then check your connections, ensure the light on the temperature circuit is blue and reboot your Pi.
 
-![Raspberry Pi with 4 sensors I2C detect screen capture](/images/uploads/2016/07/i2cdetect-4-sensor-output.png)
+<span class="img-missing">Image not preserved: Raspberry Pi with 4 sensors I2C detect screen capture</span>
 
 In the image above I have 4 sensors connected to my Pi, the Temperature sensor connection is indicated by Hex value 66. The factory preset address for the pH sensor is 102 or 66 in hexadecimal as mentioned above, if you have more than 1 temperature circuit connected then you will need to specify a different value. To do this we need to add some python code to our Pi.
 
@@ -258,7 +258,7 @@ All of this python code is available on my HydroPi [GitHub repository](https://g
 
 We now transfer our code to our chosen folder on the Pi using an FTP client and then run the program.
 
-![Atlas Scientific Temperature Sensor Code screen capture](/images/uploads/2016/07/temperature-sensor-code.png)
+<span class="img-missing">Image not preserved: Atlas Scientific Temperature Sensor Code screen capture</span>
 
 The screenshot above shows that we are ready to start sending commands to our temperature circuit, to confirm that the sensor is now fully functioning we will enter the following command
 
@@ -268,7 +268,7 @@ Poll,2.0
 
 This will poll the sensor every 2 seconds and return the result until a ctrl-c command is entered as shown below, to stop the program enter ctrl-c again.
 
-![Atlas Scientific Temperature Polling screen capture](/images/uploads/2016/07/temperature-sensor-code-polling-1.png)
+<span class="img-missing">Image not preserved: Atlas Scientific Temperature Polling screen capture</span>
 
 With the sensor now working, there are also a series of other commands that we now have available to us to configure our probe. Above I have shown how to change the reading from Celsius to Fahrenheit.
 

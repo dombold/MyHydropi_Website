@@ -1,0 +1,26 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { categoryName, formatDate } from '../lib/site';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+}
+const { post } = Astro.props;
+const { title, description, date, hero, heroAlt, categories } = post.data;
+---
+
+<article class="card">
+  <a class="card-link" href={`/${post.id}/`}>
+    {hero ? <img src={hero} alt={heroAlt ?? ''} loading="lazy" decoding="async" /> : <div class="card-ph" aria-hidden="true" />}
+    <div class="card-body">
+      <p class="meta"><time datetime={date.toISOString()}>{formatDate(date)}</time></p>
+      <h2>{title}</h2>
+      <p>{description}</p>
+    </div>
+  </a>
+  {categories.length > 0 && (
+    <ul class="tags" aria-label="Categories">
+      {categories.map((c) => <li><a href={`/category/${c}/`}>{categoryName(c)}</a></li>)}
+    </ul>
+  )}
+</article>

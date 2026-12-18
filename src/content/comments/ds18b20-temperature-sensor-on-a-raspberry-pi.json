@@ -1,0 +1,117 @@
+{
+ "comments": [
+  {
+   "author": "Rob",
+   "date": "May 11, 2016 at 9:40 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic, thanks for the detailed explanation. Especially on the technical side. Do you know any reason why this sensor would be better than others currently on the market? Do you perhaps have any top recommendations? Like a top three for instance?? Sorry for all the questions. Many thanks. Rob."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 11, 2016 at 11:02 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks Rob, I decided to use this sensor primarily because of it’s price, it’s only about $5, but also the code to run it is quite simple and adaptable. If your looking for something that is a little more industrial in quality then I suggest you take a look at this one over at \nAtlas Scientific\n."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "John Rico",
+   "date": "May 15, 2016 at 1:07 am",
+   "byAuthor": false,
+   "body": [
+    "Hey I like your review and instructions on how I use this waterproof temperature sensor. Its is so informative and enjoyable to read. Im planning to buy one of this sensor. But i have some questions. Do I need to put these on the pool? does it shock you when it gets wet? is it hard to install this?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 15, 2016 at 9:59 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks John, the benefit of this sensor is that it’s waterproof, so you can put it in the pool or out in the weather. The other option is to connect it to your pool plumbing with a \nthermowell\n. There are only 3 wires so it’s very easy to install and the voltage is so low that there’s no chance of getting a shock."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Daggok",
+   "date": "June 28, 2016 at 1:00 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic",
+    "Very detailed review ,especially how well you explained the tech part ,I even think I understand it all !",
+    "The best part is that is waterproof so we don’t any accidents if it gets in touch with the water .",
+    "Well now I know where i should check if someday i need something like this .",
+    "Ruben"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 28, 2016 at 7:24 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Ruben",
+      "Glad you found it helpful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Bob Conklin",
+   "date": "December 30, 2017 at 1:08 am",
+   "byAuthor": false,
+   "body": [
+    "Hello Dominic\n\nGreat write up and even better site and project!\n\nOne question I had, and it is a real newbie one. You mention using the “import os” command to add the correct python modules. When I tried that, I received the usual command not found error. I have a little Linux expirence, but I am not familiar with this command.\n\nIs it run from the directory where the MAC address of the sensor is located or where the python script is placed?\n\nThank you kindly!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 10, 2018 at 2:11 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Bob\n\nThe os module is part of the standard python library, the import os command is used inside the python script to import the module, I think I may have confused you into thinking that these are command line functions but they are actually just snippets from the full python program, you can see the full python code \nhere\n.\n\nHope this helps."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "ade",
+   "date": "August 22, 2019 at 11:20 am",
+   "byAuthor": false,
+   "body": [
+    "do i have to use gpio pin 4 ?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 22, 2019 at 1:11 pm",
+     "byAuthor": true,
+     "body": [
+      "GPIO pin 4 is the default pin configured on the Pi when you enable 1-Wire functionality in the raspi-config menu, it is possible to configure one of the other GPIO pins to perform the function using the following commands",
+      "sudo nano /boot/config.txt",
+      "At the bottom of the file edit the “dtoverlay=w1-gpio” line to",
+      "dtoverlay=w1-gpio,gpiopin=x",
+      "x being the required GPIO pin number."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "ade",
+   "date": "August 22, 2019 at 2:16 pm",
+   "byAuthor": false,
+   "body": [
+    "brilliant – thanks 🙂"
+   ],
+   "replies": []
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+---
+type Comment = {
+  author: string;
+  date: string;
+  byAuthor: boolean;
+  body: string[];
+  replies: Comment[];
+};
+
+interface Props {
+  comments: Comment[];
+}
+const { comments } = Astro.props;
+---
+
+<ol class="comments">
+  {comments.map((c) => (
+    <li class:list={['comment', { 'by-author': c.byAuthor }]}>
+      <p class="comment-head">
+        <strong>{c.author}</strong>
+        {c.byAuthor && <span class="badge">Author</span>}
+        {c.date && <span class="meta">{c.date}</span>}
+      </p>
+      {c.body.map((p) => <p class="comment-text">{p}</p>)}
+      {c.replies.length > 0 && <Astro.self comments={c.replies} />}
+    </li>
+  ))}
+</ol>

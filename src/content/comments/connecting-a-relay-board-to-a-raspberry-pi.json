@@ -1,0 +1,103 @@
+{
+ "comments": [
+  {
+   "author": "Salvatore V Jenkins Jr.",
+   "date": "June 13, 2016 at 5:48 pm",
+   "byAuthor": false,
+   "body": [
+    "At the end of last year I had become interested in the cool things being down with the Raspberry Pi, handheld video games systems, robots, light shows, servers, etc. and I am interested in learning more.",
+    "As I read your post I found myself thinking what can you use the relay board for, what projects can you incorporate a relay board in and what can a relay board make a Raspberry Pi do?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 14, 2016 at 12:20 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Salvatore, I’m using the relay board to switch pool pumps, waterfall pumps and lights at the moment but pretty much any AC powered device that you want to turn on/off remotely you can control."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Caleb",
+   "date": "December 7, 2016 at 4:59 am",
+   "byAuthor": false,
+   "body": [
+    "This is super helpful. Thanks a ton for this. I actually have a relay board and was told that I could actually configure and connect a Raspberry Pi to it. I really didn’t know if that was true or how to do it. But this really did help me with it. Thanks a lot of the helpful information."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 7, 2016 at 5:27 am",
+     "byAuthor": true,
+     "body": [
+      "Hey Caleb",
+      "Really glad that you found this helpful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob",
+   "date": "January 9, 2017 at 5:51 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,\n\nCan you elaborate a little more on how that transistor and resisters changes a 3.3v output from the gpo pin to a zero single to the relay?\n\nLoving with website by the way!\n\nRob"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 9, 2017 at 11:23 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Rob",
+      "Loosely you can think of the transistor as a switch, when the GPIO pin on the Pi goes HIGH (3.3V) on the Base(B) of the transistor this closes the switch and allows current to flow between the Collector(C) and the Emitter(E) and effectively connects the relay pin to ground(0V), activating the relay. The resistors are there to control the source/sink current so as not to damage the GPIO port. You can see a similar example using a FET rather than an NPN transistor here under \nControlling the LED\n. When it comes to electronic circuits I am still learning myself so I would encourage you to search for a more detailed explanation.",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob Kramer",
+   "date": "January 9, 2017 at 2:45 pm",
+   "byAuthor": false,
+   "body": [
+    "Thanks for the great explanation. I didn’t realize I should be keeping a max amperage of 3mA through these pins.\n\nRob"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 9, 2017 at 4:55 pm",
+     "byAuthor": true,
+     "body": [
+      "Hey Rob, you can actually draw more than 3mA but it’s really hard to find a definitive answer. From my reasearch you shouldn’t draw more than 16 mA from an individual GPIO or more than 50 mA from the GPIO as a whole, but this dates back to the original Pi, for more info have a look at \nthis\n."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Chris",
+   "date": "August 28, 2019 at 8:01 pm",
+   "byAuthor": false,
+   "body": [
+    "Thank you for the instructions. I am coming up with my own pool control system. I have the software more or less working and I am now working on the hardware part. Would a PN2222 transistor work? I used that transistor but it seems not to work. As I understand, the base (pin2) of the transistor should connect to a 2k resistor (I do not have a 2.2k on hand), the other side of that resistor should connect to both 10k resistor and to the gpio pin. The 10k resistor should connect to the ground. Is that correct?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 29, 2019 at 10:52 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Chris\n\nThe PN2222 should be fine as it is a similar transistor but is designed to handle much higher currents. Your description of the resistor configuration seems correct as well."
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

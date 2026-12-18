@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { NAV, FOOTER_LINKS, SITE_TITLE, SITE_TAGLINE } from '../lib/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+}
+
+const { title, description = SITE_TAGLINE, image } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE_TITLE}` : `${SITE_TITLE} – ${SITE_TAGLINE}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title ?? SITE_TITLE} />
+    <meta property="og:description" content={description} />
+    {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+    <meta name="theme-color" content="#0b4f6c" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2.5c-.3 0-.6.2-.8.4C9.3 5.4 5 11 5 14.8A7 7 0 0 0 12 22a7 7 0 0 0 7-7.2c0-3.8-4.3-9.4-6.2-11.9a1 1 0 0 0-.8-.4Zm-3.3 12.2a.9.9 0 0 1 .9.9 2.6 2.6 0 0 0 2.6 2.6.9.9 0 1 1 0 1.8 4.4 4.4 0 0 1-4.4-4.4.9.9 0 0 1 .9-.9Z"/></svg>
+          <span>{SITE_TITLE}</span>
+        </a>
+        <nav aria-label="Main">
+          <ul>
+            {NAV.map((n) => (
+              <li><a href={n.href} aria-current={isCurrent(n.href) ? 'page' : undefined}>{n.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <nav aria-label="Footer">
+          <ul>{FOOTER_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+        </nav>
+        <p>
+          Code for every project is on <a href="https://github.com/dombold/MyHydroPi">GitHub</a>.
+          Originally published 2016–2019 and restored from the Internet Archive.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

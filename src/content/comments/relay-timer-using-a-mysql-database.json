@@ -1,0 +1,84 @@
+{
+ "comments": [
+  {
+   "author": "Jeff",
+   "date": "August 3, 2016 at 4:42 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello Dominic,\n\nThanks for posting this, I am building a RPi controlled timer/controller for my pool and came across your website. A lot of good info here, keep up the good work! I noticed in your instruction to create the ‘timeoverride’ table you name the fields ‘relaya’, ‘relayb’, etc… but when you populate the values you use ‘powera’, ‘powerb’, etc… FYI.\n\nWill be following along here and looking forward to your updates!\n\nThanks,\n\nJeff"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 4, 2016 at 1:05 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff,\n\nThanks for pointing that out, should be fixed now. If your making a pool monitor you can find the python code I’m using \nhere\n, I haven’t had a chance to write a post on it yet but it’s a little more versatile. You can set the number of sensors and the type you have connected, the number of relays, and how many start/stop pairs you want on a relay by relay basis. It will then build the database for you. if you try it out add your own details to the configuration section and the email function, hopefully the notes in the code make sense.\n\nGood Luck\n\nDom"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Jeff",
+     "date": "August 8, 2016 at 3:27 pm",
+     "byAuthor": false,
+     "body": [
+      "Thanks Dom for posting this. I have another RPi 3 coming in the mail today. I used my first one for my sprinkler system. I have been following some of your posts with the Qemu emulator, but its time to start playing with the hardware! I was planning on using Windows IOT for my pool controller, from a example on HacksterIO, but I like your version better, especially for the scheduling events. Looking forward more of your blog posts.\n\nJeff"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "August 9, 2016 at 9:30 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks Jeff\n\nGlad to know that your finding it useful, hopefully I can get the final code out in couple of weeks, just always hard to find the time."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jon gregory",
+   "date": "May 31, 2018 at 5:12 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dom,",
+    "Thank you so much for all your work. Can you explain where I locate the python code as in what directory and then also how i kick it off to start running on boot?",
+    "Thanks\n\n1"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 31, 2018 at 8:45 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jon\n\nThe full python code can be found here at \nGITHUB\n, then navigate to the following specific file for the full code, /Python 3/Pool-Monitor/Hydropi_Main_py3.py. In order to launch the code at start up use the “Crontab” function in Linux, here’s a good \ntutorial",
+      "Hope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Doug",
+   "date": "January 26, 2019 at 2:32 pm",
+   "byAuthor": false,
+   "body": [
+    "Dom,\n\nAwesome w the pool monitor. i am incorporating it for an aeroponics setup. the prob im having is when i go to install the cymysql module. this command in particular: sudo pip-3.2 install cymysql. it returns a :sudo: pip-3.2: command not found. it creates a prob in line 81 when i run program. Any ideas?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "March 1, 2019 at 12:44 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Doug",
+      "Some of the information on the site is a bit dated as I made this quite some time ago and I used CyMySQL as there was not MySQL package at the time for Python 3, have a read of this website and it may help you install the package to allow the program to run.",
+      "https://pypi.org/project/cymysql/"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "comments": [
+  {
+   "author": "Robert",
+   "date": "February 20, 2017 at 6:02 pm",
+   "byAuthor": false,
+   "body": [
+    "Excellent article, I taught Electronics at TTI for a few years in the 90s and this article is easy to follow and very informative.\n\nAnyone new to electronics and breadboarding can follow your step by step explanation and have this board functioning in now time at all.\n\nI taught Micro Processor assembly and programming using binary and hex. This code is much easier to understand and more like basic so a student or person could program this very quickly and make adjustments with little effort.",
+    "Could this sensor be used on a field camera to trigger a camera to capture pics or video clips?",
+    "Thank you for the article and it is an excellent read."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 20, 2017 at 8:18 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Robert",
+      "You read my mind, my next article is going to be about using the motion sensor to trigger the camera and then emailing the picture or video."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Geoff",
+   "date": "February 25, 2017 at 10:58 pm",
+   "byAuthor": false,
+   "body": [
+    "My first read this was bit over my head, but so interesting.",
+    "How is the Python code implemented? (Edit- oops, nevermind, I found your article on Raspian in software tuts)",
+    "Also, I wonder, are housings available for the Raspberry Pi and motion sensor? That’d be nice if I was going to use the detector day to day.",
+    "This is a cool, well-written site. I’ll be back Thanks!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 27, 2017 at 3:17 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Geoff",
+      "Glad that you found the information useful, as for cases there are several out there, here’s a selection of my \nfavorites",
+      "Hope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import CommentList from '../components/CommentList.astro';
+import { categoryName, formatDate, sortedPosts } from '../lib/site';
+
+// Posts and pages share the site root, matching the original WordPress URLs.
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  const pages = await getCollection('pages');
+  return [
+    ...posts.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'post' as const, id: entry.id } })),
+    ...pages.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'page' as const, id: entry.id } })),
+  ];
+}
+
+const { kind, id } = Astro.props;
+const entry = kind === 'post' ? await getEntry('posts', id) : await getEntry('pages', id);
+if (!entry) throw new Error(`Missing entry ${kind}/${id}`);
+
+const { Content } = await render(entry);
+const data = entry.data;
+const categories = 'categories' in data ? data.categories : [];
+const listCategory = 'listCategory' in data ? data.listCategory : undefined;
+const listed = listCategory
+  ? (await sortedPosts()).filter((p) => p.data.categories.includes(listCategory))
+  : [];
+const comments = (await getCollection('comments')).find((c) => c.id === id)?.data.comments ?? [];
+const countAll = (cs: typeof comments): number => cs.reduce((n, c) => n + 1 + countAll(c.replies), 0);
+---
+
+<Base title={data.title} description={data.description} image={data.hero}>
+  <article class="entry">
+    <header class="entry-header">
+      <h1>{data.title}</h1>
+      {kind === 'post' && (
+        <p class="meta">
+          By Dominic · <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
+          {data.updated && <> · updated {formatDate(data.updated)}</>}
+        </p>
+      )}
+      {categories.length > 0 && (
+        <ul class="tags" aria-label="Categories">
+          {categories.map((c) => <li><a href={`/category/${c}/`}>{categoryName(c)}</a></li>)}
+        </ul>
+      )}
+    </header>
+
+    {data.hero && <img class="entry-hero" src={data.hero} alt={data.heroAlt ?? ''} />}
+
+    {kind === 'post' && (
+      <aside class="note" aria-label="About this article">
+        Written in {data.date.getUTCFullYear()} for Raspbian and Python of that era. Commands and package
+        names may have changed in current Raspberry Pi OS releases.
+      </aside>
+    )}
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+
+  {listed.length > 0 && (
+    <section aria-labelledby="listed">
+      <h2 id="listed" class="section-title">Articles</h2>
+      <div class="grid">{listed.map((p) => <PostCard post={p} />)}</div>
+    </section>
+  )}
+
+  {comments.length > 0 && (
+    <section class="comments-section" aria-labelledby="comments">
+      <h2 id="comments">{countAll(comments)} comments from the original site</h2>
+      <p class="meta">Comments are closed. These are kept for the questions and answers they contain.</p>
+      <CommentList comments={comments} />
+    </section>
+  )}
+</Base>

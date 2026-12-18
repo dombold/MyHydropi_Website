@@ -1,0 +1,64 @@
+{
+ "comments": [
+  {
+   "author": "Carlton Gonder",
+   "date": "May 25, 2016 at 1:47 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "I will be bookmarking your site basically on the grounds that it has a great deal of good data. Also, you have portrayed it in such a straightforward method for how to associate Wi-Fi on a Raspberry Pi. Truly had no clue about how simple it is. Much obliged to you for such a brilliant article loaded with data.",
+    "Yours Truly,",
+    "Carlton"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 25, 2016 at 2:24 pm",
+     "byAuthor": true,
+     "body": [
+      "No worries Carlton, glad you found it useful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Matthew",
+   "date": "June 18, 2019 at 1:49 pm",
+   "byAuthor": false,
+   "body": [
+    "This is perfect for me as I have been having trouble setting up the wifi on my new Raspberry Pie 2 as the instructions that came with it did not make any sense to me at all and you have explained it so much easier than the instructions that came with it",
+    "Maybe now I can run my Pi out in the shed a bit further away from my house, thanks so much for this 🙂"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 18, 2019 at 2:13 pm",
+     "byAuthor": true,
+     "body": [
+      "Glad you found it helpful Matt"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Fahim Shahriar",
+   "date": "June 18, 2019 at 1:55 pm",
+   "byAuthor": false,
+   "body": [
+    "This is a very helpful article. Thanks for showing the process of connecting WiFi so clearly."
+   ],
+   "replies": []
+  },
+  {
+   "author": "Pentrental",
+   "date": "June 18, 2019 at 2:55 pm",
+   "byAuthor": false,
+   "body": [
+    "Wow very thorough and informative post on Raspberry Pi 2, thank you. WiFi definitely is a must-have and I’m always looking for ways to improve my connection. Very helpful to know that I’ll need a USB dongle in order to setup the Raspberry Pi 2. Thank you for the reference to Raspberry Pi Foundation instructions, again very informative, as with the coding. I’ve bookmarked your Amazon link and post for when it’s time for an upgrade, thanks again!"
+   ],
+   "replies": []
+  }
+ ]
+}

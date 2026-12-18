@@ -1,0 +1,69 @@
+{
+ "comments": [
+  {
+   "author": "Keith",
+   "date": "November 25, 2016 at 6:29 am",
+   "byAuthor": false,
+   "body": [
+    "This is just the type of book I need.\n\nAlthough obviously aimed at kids, anything written for a more advanced audience will be completely over my head.\n\nIf i wanted to learn more from the author, which of her resources would you recommend? Her YouTube channel or Google + courses?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "November 25, 2016 at 7:07 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Keith",
+      "This is a great book for covering the basics, if you want to get the most out of it then I recommend the \nGeek Gurl Diaries\n to discover more. Once your ready to move on to more advanced topics check out my review of \nExploring Raspberry Pi\n, this book is definitely a step up but covers the Pi in a lot more depth.",
+      "Good Luck",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Vertical Veloxity",
+   "date": "December 6, 2016 at 4:35 am",
+   "byAuthor": false,
+   "body": [
+    "Wow this is amazing! I am so glad to be living in this time in human history. Although we might be one push of a button away from ending it all. Never before has so much been available to the common person in terms of information and opportunity.\n\nI know my way around a computer. But there is so much that I don ‘t know. I have favorited your site so I can l learn more great things. Thanks"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 6, 2016 at 4:43 am",
+     "byAuthor": true,
+     "body": [
+      "Hi",
+      "Glad you found it helpful",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Paul",
+   "date": "December 10, 2016 at 4:12 am",
+   "byAuthor": false,
+   "body": [
+    "I’ve been planning to get a Raspberry Pi but wondered if it is something I would be able to figure out. Seeing that there are books like “Adventures in Raspberry Pi” is nice to see.\n\nAt first, I was worried this book would be too simple, but I liked the fact that you explained that it is really for any Raspberry Pi beginner user of any age. It is helpful that it begins with simple steps, then increases and uses the previous lessons in the next.\n\nDo you think a book like this can still be helpful if they update to a newer version of Raspberry Pi? I would hate to buy it only to find out they have updated the Pi and all that book content is no longer valid.\n\nThanks for sharing this resource\n\nCheers\n\nPaul"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 11, 2016 at 1:42 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Paul",
+      "The book is updated with each new version of the Pi (currently ver 3) but these updates are generally hardware and performance improvements that don’t greatly affect the information contained in this book. The projects and software that are covered are topics that haven’t really changed, these are the basics of Linux and the Pi, therefore if you are just starting out this book will be helpful for quite some time to come.",
+      "Regards",
+      "Dominic"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

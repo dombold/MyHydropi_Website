@@ -1,0 +1,132 @@
+{
+ "comments": [
+  {
+   "author": "Caer_Baer",
+   "date": "May 25, 2016 at 3:32 pm",
+   "byAuthor": false,
+   "body": [
+    "I think you’re doing a great job here. I truly feel like I could easily follow your instructions and set up a static IP for a Rasberry Pi.",
+    "But, could you explain to me why I would need to do this? What is the use of such a thing?",
+    "Thanks and keep it up!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 26, 2016 at 2:02 am",
+     "byAuthor": true,
+     "body": [
+      "Hi,",
+      "The main advantage of having a static IP address is that you don’t have to worry about your router giving the Pi a new addresses each time it reboots. This means that you can create your code to automatically log in with confidence."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Mara",
+   "date": "June 11, 2019 at 1:35 pm",
+   "byAuthor": false,
+   "body": [
+    "I really like the screenshots you used to illustrate your instructions and to show me what I will actually see when setting this up.  I understand what you’re saying about this being useful if you are setting up as a Web Server, I’m going to share with some friends I know, as they might find this helpful ."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 11, 2019 at 1:45 pm",
+     "byAuthor": true,
+     "body": [
+      "Glad you found it helpful Mara"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Pentrental",
+   "date": "June 11, 2019 at 1:50 pm",
+   "byAuthor": false,
+   "body": [
+    "Great work here on this thorough and specialized post on configuring a static IP address. I appreciate that you provided a step by step explanation on how to set this up. I’m definitely going to bookmark and forward your post to a few friends who I think will find it useful, well done."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 11, 2019 at 11:34 pm",
+     "byAuthor": true,
+     "body": [
+      "Appreciate the feedback"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Peter Steier",
+   "date": "June 29, 2019 at 9:13 pm",
+   "byAuthor": false,
+   "body": [
+    "As by June 29, this no longer works. In the newest Raspbian NOOBS v3_1_1 the file /etc/dhcpcd.conf has disappeared. I do not know why the raspbian creators have to change such basic things in every version. My present version is:",
+    "pi@raspberrypi:~ $ cat /etc/os-release\n\nPRETTY_NAME=”Raspbian GNU/Linux 10 (buster)”\n\nNAME=”Raspbian GNU/Linux”\n\nVERSION_ID=”10″\n\nVERSION=”10 (buster)”\n\nVERSION_CODENAME=buster\n\nID=raspbian\n\nID_LIKE=debian",
+    "pi@raspberrypi:~ $ cat /etc/rpi-issue\n\nRaspberry Pi reference 2019-06-20\n\nGenerated using pi-gen, \nhttps://github.com/RPi-Distro/pi-gen\n, 150e25c4f8123a4c9c63e8dca1b4737fa6c1135c, stage5"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 30, 2019 at 10:07 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Peter",
+      "The new version of Raspbian, “Buster” came out about a week ago replacing “Stretch”. Raspbian is based on the Linux Debian OS and when Debian is updated so is Raspbian. The Raspberry Pi Foundation jumped the gun a bit on this release however to coincide with the release of the new Raspberry Pi 4. The official release date for the Debian Buster update that Raspbian is based on is the 7th of July, 2019.",
+      "With that said I can’t reproduce your problem, the /etc/dhcpcd.conf file is available in the latest version of “Buster” that I have installed on a Pi3. Execute the following commands in the terminal and see if it helps:",
+      "sudo apt-get update\n\nsudo apt-get upgrade\n\nsudo nano /etc.dhcpdcd.conf",
+      "Let me know if you get it sorted out"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Bob Doe",
+   "date": "August 5, 2019 at 1:42 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic! Great page!",
+    "I’ve also been trying to set a static IP with buster and (even though im a beginner with raspbian) haven’t found a way yet to disable DHCP. I’m afraid the only way to fix this is downgrading to Stretch.",
+    "Again, i’m not super experienced with Raspbian so forgive me when I’m wrong. 🙂",
+    "Greetings from Amsterdam."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 6, 2019 at 10:57 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Bob\n\nMaking changes to the dhcpcd.conf file should be all that you need for your Pi to have a static IP address in Buster without the need to shut down the dhcp server. If you really want to shut it down then use the following commands",
+      "sudo systemctl disable dhcpcd.service\n\nsudo reboot",
+      "but make sure that you can access your Pi using a keyboard and monitor just in case you lose connection and need to enable it again."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Vivek",
+   "date": "August 30, 2019 at 6:13 am",
+   "byAuthor": false,
+   "body": [
+    "I want both eth0 and wlan0 to be static. dhcpcd.conf does not work ij buster for me.\n\nwhen I put them in interfaces network works but the panel on the desktop shows two red cross marks and dhcp service not found"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 30, 2019 at 10:00 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Vivek\n\nI’m confident that changing the dhcpcd.conf file works in Buster as I have tried it out now on both a Pi3 and Pi4. My suggestion would be to remove all the changes that you have made to the dhcpcd.conf file and get the connection to your Pi working first, then confirm the IP address range that has been allocated by your router, then work from there to set up just the eth0 connection. Once that is working repeat the process for wlan0."
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "comments": [
+  {
+   "author": "Nancy B.",
+   "date": "December 5, 2016 at 5:58 pm",
+   "byAuthor": false,
+   "body": [
+    "Great article with lots of good information. I don’t consider myself very good at soldering, but I do have a great story…",
+    "Years ago I bought a used Thinkpad laptop from eBay and all was well – until I decided to reinstall it. Turns out the BIOS had an administrator password set so I was locked out, and left with a very expensive brick! Also, Thinkpads do not have a way to reset this admin password – it is stored on an EEPROM chip on the motherboard. The only way to revive the machine was to replace the EEPROM!",
+    "I tried to find a company – any company – to do this for me, but no one would even attempt it. So, me being the stubborn one said, “Fine! I will do it myself!”, after all, what did I have to lose at that point?",
+    "I ordered a new EEPROM from eBay and I was on my way… I had to disassemble the entire system to get to the offending EEPROM. The new EEPROM was only about 1/4″ square, and when I looked at it, I thought it had 3 pins on either side – WRONG! Looking at it with the magnifying glass showed that there were, in fact, 5 pins on each side!",
+    "I took my soldering iron, and my desolder braid and started to work. Getting the old chip off was fairly easy, but soldering the replacement EEPROM was tense, to say the least.",
+    "I am happy to report that after I got everything reassembled, and turned on the machine – IT WORKED! I used the laptop for about 5 more years before it was just too old 🙂"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 6, 2016 at 1:26 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Nancy",
+      "Great story, can’t say I have ever had to try and replace anything that delicate yet but congratulations on getting it all working.",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Karlo",
+   "date": "December 5, 2016 at 6:32 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi there. Thank you for providing a very in-depth article here. There are lots of interesting points you have made. My hobby is definitely electronics so I could benefit from this for sure. What I like about non temperature controlled soldering iron is that is very cheap and very easy to use."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 6, 2016 at 1:24 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Karlo",
+      "I agree that the non-temperature controlled irons are cheap but you really do get what you pay for. I would highly recommend spending that little bit extra on a temp controlled one as it makes all the difference when working on delicate parts, but that just my opinion. Good luck with your future projects",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

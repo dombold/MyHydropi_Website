@@ -1,0 +1,82 @@
+{
+ "comments": [
+  {
+   "author": "Sara",
+   "date": "June 13, 2016 at 10:12 pm",
+   "byAuthor": false,
+   "body": [
+    "Wow thanks for the step-by-step instructions to setup my own web server! I’ve been wanting to host my own websites forever! You really made it easy to follow. I have been tired of paying for hosting services that were unreliable knowing I could do it myself and manage the reliability. This was just what I needed, thanks!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 14, 2016 at 12:11 am",
+     "byAuthor": true,
+     "body": [
+      "Glad you found it helpful Sara"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "roger hammond",
+   "date": "December 16, 2018 at 12:42 am",
+   "byAuthor": false,
+   "body": [
+    "php5 is deprecated now. it appears you have to drop the 5 off any reference to PHP and it will install v7."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 16, 2018 at 3:00 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Roger",
+      "Your right, this post as it’s a couple of years old now so it’s probably time that I updated it as a couple of things have changed now when it comes to hosting a website on raspbian."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Ken Kayser",
+   "date": "December 19, 2018 at 12:36 am",
+   "byAuthor": false,
+   "body": [
+    "Hi. Great instructions and I figured out the part that Roger was talking about above. However, I was never given the opportunity to enter a password for root during the installation and have tried everything I could find about resetting the root password but nothing seems to help. Any suggestions?"
+   ],
+   "replies": []
+  },
+  {
+   "author": "Andrew",
+   "date": "January 15, 2019 at 8:54 pm",
+   "byAuthor": false,
+   "body": [
+    "Hey Ken – you just need to run installation :\n\nsudo mysql_secure_installation"
+   ],
+   "replies": []
+  },
+  {
+   "author": "David Clay",
+   "date": "December 2, 2019 at 9:25 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic when I try to install Mysql after following your instructions everytime i type cmd\n\nsudo mysql -p -u root\n\nI get prompt: Maria DB [(none)] >\n\nIs there something I am doing wrong?",
+    "I am not getting mysql > . as i understand I should be ?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 9, 2019 at 11:48 am",
+     "byAuthor": true,
+     "body": [
+      "Hi David",
+      "It’s working fine, MariaDB is a fork of the original MySQL after it was purchased by Oracle, \nMariaDB\n is community-developed software designed as a drop-in replacement for MySQL"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

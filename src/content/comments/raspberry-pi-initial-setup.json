@@ -1,0 +1,58 @@
+{
+ "comments": [
+  {
+   "author": "Dancinscot",
+   "date": "June 7, 2019 at 5:13 pm",
+   "byAuthor": false,
+   "body": [
+    "This is terrific! I had heard about these devices a few years ago and last year my room mate had one set up. They are really cool machines!",
+    "This is the first time I have seen an article outlining the step-by-step how-to set it up.",
+    "Thanks for all the tips and references! Anyone who is wanting to will be able to get it set up properly."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 11, 2019 at 1:48 pm",
+     "byAuthor": true,
+     "body": [
+      "Glad I could help"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Shannon",
+   "date": "June 7, 2019 at 5:19 pm",
+   "byAuthor": false,
+   "body": [
+    "Thank you for your very detailed instructions for setting up a Raspberry Pi! I would have been completely lost if not for you. The section on setting up the Putty communications software was especially helpful for me.",
+    "Thanks to your help and expertise I was able to get my Raspberry Pi up and operational in a short amount of time, which for me is a gigantic feat! Thanks again!"
+   ],
+   "replies": []
+  },
+  {
+   "author": "Robert J Warneck",
+   "date": "June 7, 2019 at 10:18 pm",
+   "byAuthor": false,
+   "body": [
+    "Your instructions on how to set up the raspberry pi are direct, exact and very detailed.  Is the raspberry pi 3 a good unit for students? Is this something that can be introduced to younger students or is at a more high school level?  For me I always have trouble setting this kind of equipment up, but because of your very detailed instructions, I should actually be able to do it!",
+    "Thank You",
+    "Robert"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 8, 2019 at 8:17 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Robert",
+      "The Raspberry Pi is an excellent unit for students to learn on and was one of the driving factors in its development. It was intended to be cheap so the students could experiment with things like the operating system and dive into the components of a PC without the worry of damaging a more expensive machine, you can read more about the history over at the \nRaspberry Pi Foundation website\n.",
+      "Hope this helps."
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

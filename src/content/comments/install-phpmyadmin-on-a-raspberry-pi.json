@@ -1,0 +1,128 @@
+{
+ "comments": [
+  {
+   "author": "Salvatore V Jenkins Jr.",
+   "date": "June 13, 2016 at 8:12 pm",
+   "byAuthor": false,
+   "body": [
+    "I would have to read your other article such as the Raspberry pi web server and your getting start page but this all seems interesting. As I said in another comment I am looking to get into working with the Raspberry pi and learning everything I can about what they are capable of doing. Your instructional posts are very detailed, easy to understand and follow. Do you have a youtube channel?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 14, 2016 at 12:12 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks Salvatore, glad you found it useful, no youtube channel yet but maybe in the future."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Marcus",
+   "date": "August 29, 2016 at 7:18 pm",
+   "byAuthor": false,
+   "body": [
+    "I love the fact that it’s so easy to download and start the phpMyAdmin installation as a simple command in the terminal.",
+    "Raspberry pi has really changed the way that we look at computers. Crazy how you can have a fully functioning web server in a small device as a pi.",
+    "I really like phpMyAdmin as well but I often use MySQL workbench to handle my mysql database.",
+    "It’s a standalone program and not run in the browser. Have a look at it if you want.",
+    "Thanks"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 30, 2016 at 12:41 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks Marcus, i’ll definitely look into the MySQL workbench anything that makes working with a database easier i’m all for."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob",
+   "date": "October 30, 2016 at 8:40 am",
+   "byAuthor": false,
+   "body": [
+    "Thanks for the fantastic yet easy to follow tutorials. But I noticed one small detail that needs to be changed on this page: in the last step you are prompted to log into phpMyAdmin. To log in, the username needs to be “root”, but the password that needs to be entered depends on whether the passwords for MySQL and phpMyAdmin are the same or not. If they are different, use the password for MySQL.",
+    "I had about five minutes of “But…but… I followed all the directions and everything worked perfectly up to now! Why do you suddenly hate me, tiny Pi computer? Why?”",
+    "That’s what I get for using different passwords on everything. 🙂"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "November 6, 2016 at 3:46 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Rob",
+      "I try and write these processes down as I go through doing them myself but there’s always that chance that I am going to miss something. Really appreciate you taking them time to highlight this to me, should be all fixed now.",
+      "Regards\n\nDom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Pippo",
+   "date": "March 31, 2017 at 5:31 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi, great tutorial, but I have a problem: I have a 404 response from my browser, how can I solve?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 1, 2017 at 12:02 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Pippo",
+      "404 errors can happen for a range of reasons but my first guess would be to ensure that the apache2.conf file is updated correctly, if that doesn’t help then just contact me directly and I’ll try and help you out."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Amber",
+     "date": "June 25, 2018 at 6:27 pm",
+     "byAuthor": false,
+     "body": [
+      "Hi Dom,",
+      "I am also getting the error 404 page. I have successfully opened the apache web server, and then the edited php page. I think I could possibly be inserting the edit to the apache2.conf file incorrectly (or possibly in the wrong apache2.conf file?), however I am uncertain. Could you possibly walk through to the location of the file that needs editing? Thank you again. -A"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "July 8, 2018 at 11:10 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Amber\n\nReading back over the instructions it does seem a bit vague, try editing the apache2.conf file using the following command\n\nsudo nano /etc/apache2/apache2.conf\n\nIf it still isn’t working and you know the webserver is showing the php page then it seems there might have been a problem with the installation of phpmyadmin itself"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "M",
+   "date": "April 23, 2017 at 5:43 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "when entering the command sudo /etc/init.d/apache2 restart , i found that the output was failed. do you have any idea what’s going on? thank yoou!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 24, 2017 at 4:29 am",
+     "byAuthor": true,
+     "body": [
+      "Without knowing more information I’m not sure I can help, email me directly from the contact page and I’ll see if I can help you out."
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

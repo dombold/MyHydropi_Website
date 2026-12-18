@@ -1,0 +1,393 @@
+{
+ "comments": [
+  {
+   "author": "Jeff",
+   "date": "September 11, 2016 at 5:50 pm",
+   "byAuthor": false,
+   "body": [
+    "Dominic,\n\nThanks for posting this. It’s really going to give me a good head start on my system for my pool. Going to modify it so I can control my heater and pool temp.\n\nThanks again for posting.",
+    "Jeff"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "September 12, 2016 at 5:16 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff,\n\nGlad your finding it helpful, good luck with your own project, let me know how it goes.\n\nDom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Todd",
+   "date": "September 25, 2016 at 10:41 pm",
+   "byAuthor": false,
+   "body": [
+    "Dominic, Thanks again for the work on this!!. I am using a 16 Channel relay. As soon as I initialize more than 9 relays, I lose the individual relay on the Home page and the Timers page becomes blank. When I remove the relay’s above 9 the pages return. I am not sure if it is the php or the SQL that is causing the issue. When I query the SQL the relays 10-16 show up in the list before relay 1. Any thoughts?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "September 26, 2016 at 10:12 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Todd\n\nYep there was a problem with the way I was creating the array in the relay_table_names.php file once there was more than 10 or more relays, I have changed this now to an associative array so that the order of the names in the database don’t matter. This had a bit of a flow on effect with the presentation on both the Index and Timers page so you will also need to update the following files from \ngithub",
+      "index.php\n\ntimers.php\n\nrelay_table_names.php\n\nnum_dt_pairs.php\n\ninitial_timer_data.php",
+      "Just a few small changes to each so that the presentation order is correct. Hopefully this should solve the problem but if not let me know.",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rezka Prayudha",
+   "date": "January 5, 2017 at 6:55 am",
+   "byAuthor": false,
+   "body": [
+    "Hello Dom,",
+    "sorry if this a silly question. how could you call two i2c addresses at the same time. i dont follow the your pool monitor program, i just wanna single handledly read two i2c (based on atlas_scientific program) and send the result through mqtt to my server.",
+    "Thank you"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 5, 2017 at 2:58 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Rezka",
+      "The code doesn’t actually call two I2C addresses at the same time, it loops over the same code applying a different device address each time to read the different sensors. The Atlas Scientific code reads the result and then prints it directly to the screen but you can just as easily save the result to a variable. I haven’t worked with MQTT for sending data but for a Python 3 example of reading the sensors and then using the \nPaho Python Client\n to send the result you could use \nthis code\n, just delete the sensors and prints that you don’t need.",
+      "Hope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rezka Prayudha",
+   "date": "March 1, 2017 at 7:17 am",
+   "byAuthor": false,
+   "body": [
+    "Hello Dom,\n\nI am currently doing stuff with your website code *too tired playing with node*\n\nSo now I am at the Graph Menu but I do not see any chart/graph show up. I already changed the table name and also looked into hydropi.js. But still nothing.\n\nSo I read about google chart, and I wanna ask. Should you put the script source for example in index.php or not? because the chart is not loading.",
+    "Thank you."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "March 1, 2017 at 9:04 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Rezka",
+      "My first thought as to why the charts aren’t showing any information would be that there are no measurements in your MySQL database during the requested time period. When the page first loads it looks to see what sensor names you have added to the database and creates a space for each chart. The google line chart plot is then created based on the measurements for each sensor in the last 24 hours, if there are no measurements in that time then no line plot will be shown. If you have measurements from before this then try changing line 96 in graph.php from",
+      "google.setOnLoadCallback(function(){drawChart(1)});\n\nto\n\ngoogle.setOnLoadCallback(function(){drawChart(7)});",
+      "This will then try to chart measurements from the last 7 days.",
+      "To answer your 2nd question, you can call the chart script on any page that you want them to appear, it doesn’t have to be on the index.php page.",
+      "If this doesn’t solve your problem then feel free to contact me at \ndombold@myhydropi.com\n and I’ll help as much as I can."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Rezka Prayudha",
+     "date": "March 10, 2017 at 7:06 am",
+     "byAuthor": false,
+     "body": [
+      "Thank you so much Dom.",
+      "I’ll contact you soon as i finish my effort. Thank you"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Simon Kong",
+   "date": "March 1, 2017 at 2:46 pm",
+   "byAuthor": false,
+   "body": [
+    "Hey, was trying to host this on a sub directory.\n\ne.g\n\nin /var/www/html/HydroPi/ instead of the base html/\n\nhad to change your links from absolute to relative.\n\nelse when trying to use the link to access settings.php, it would try to link to \nhttp://siteName/settings.php\n instead of \nhttp://siteName/HydroPi/settings.php",
+    "change php/top_menu.php",
+    "(a href=”/index.php” rel=”nofollow”)Home(/a)\n\n(a href=”/graphs.php” rel=”nofollow”)Graphs(/a)\n\n(a href=”/timers.php” rel=”nofollow”)Timers(/a)\n\n(a href=”/dosage.php” rel=”nofollow”)Dosage(/a)",
+    "to",
+    "(a href=”index.php” rel=”nofollow”)Home(/a)\n\n(a href=”graphs.php” rel=”nofollow”)Graphs(/a)\n\n(a href=”timers.php” rel=”nofollow”)Timers(/a)\n\n(a href=”dosage.php” rel=”nofollow”)Dosage(/a)\n\n(a href=”settings.php” rel=”nofollow”)Settings(/a)",
+    "so just removed the “/” and it is working fine now."
+   ],
+   "replies": [
+    {
+     "author": "Simon Young Yeen Kong Win Chang",
+     "date": "March 1, 2017 at 2:56 pm",
+     "byAuthor": false,
+     "body": [
+      "Oops , the comment box used the html code lol……",
+      "anyway, edited it in github, and created a pull request",
+      "https://github.com/dombold/MyHydroPi/pull/2"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "March 1, 2017 at 4:20 pm",
+     "byAuthor": true,
+     "body": [
+      "Thanks Simon",
+      "I changed the <> to () above so at least the comment is readable and committed the pull request. Thanks for your help in making the code better, really appreciate it."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jon",
+   "date": "April 19, 2017 at 7:06 pm",
+   "byAuthor": false,
+   "body": [
+    "Great project and information. How often are you having calibrate the ph and orp sensors and how do you feel the accuracy is compared to manually testing?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 20, 2017 at 3:31 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jon",
+      "I have only re-calibrated the sensors once in the last year and that was because I had the system pulled apart over winter, after calibration I didn’t really notice any changes in the readings so I think they hold there calibration pretty well.\n\nAs for the accuracy for the first couple of weeks I got the water tested at a pool shop every couple of days to compare, the pH and ORP sensors were very accurate, the EC sensor seems to be more pool specific and needs an offset to be setup to give the correct ppm reading vs the EC reading that the sensor gives. From my research this can be any where from 0.6 – 0.9 but I have built this into the program so you just need to change the ppm to ec conversion value until the reading matches the manual testing result. I would also say that the reading are more consistent when the sensors are in slow moving water, mine are mounted in the plumbing which means that the readings can change a little bit with each 5 min reading so I tend to just use an average.",
+      "Hope this helps"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Jonathan Mills",
+     "date": "April 25, 2017 at 5:30 pm",
+     "byAuthor": false,
+     "body": [
+      "Awesome! Luckily I don’t have a saltwater pool, so one less sensor for me to buy (EC). I am going to set the relays up to my stenner pumps and have them turn on/off when the chemicals (bleach & acid) need adjusting. Might just be able to automate everything about the pool except refilling my chemical containers!"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "May 1, 2017 at 10:06 am",
+     "byAuthor": true,
+     "body": [
+      "Sounds Great, good luck with the pumps, let me know if you get it set up successfully"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jeff",
+   "date": "May 14, 2017 at 10:07 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello Dom,\n\nWorking on my controller and I am changing the timer events so they are not based on the date, but just the time. For example I want to be able to have an event that runs the pump starting at 10pm for 8 hrs, so I want to customize the Rome date picker but I can’t find too much info on it. Can you point me in the right direction for customizing it?",
+    "Thanks,\n\nJeff"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 15, 2017 at 12:33 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff",
+      "To use the date picker to select just a time change the following command in the php code, rome(input); to rome(input, { date: false });. A good reference for Rome can be found at \nhttps://bevacqua.github.io/rome/",
+      "Good luck"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Jeff",
+     "date": "May 16, 2017 at 1:20 am",
+     "byAuthor": false,
+     "body": [
+      "Thanks, but I did see the github and the example, but I can’t find where and how to change the date picker style in your website files. I tried changing the ‘type=\\”datetime\\’ in timers.php, which is the closest I can find but it has no effect. My PHP/webpage experience is null!\n\nThe example from the ROME github doesn’t appear to be the same as your web page for the Pool Monitor website."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "May 16, 2017 at 3:44 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff",
+      "My PHP experience is pretty limited too but try making these changes. In the file initial_timer_data.php change lines 13 and 14 to the following",
+      "echo” rome(gpo” .$loop. “starttime” .$i. “, {date: false});\\n”;\n\n echo” rome(gpo” .$loop. “stoptime” .$i. “, {date: false});\\n”;",
+      "This is the equivalent of the rome(input, { date: false }); command that I mentioned before.",
+      "This should at least set the \nrome datepicker\n to only show the time, problems may occur in other scripts because of the missing year, month and day details. If any complications arise just email me directly from the contact page then I can give you more complete answers than I can in here."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Jeff",
+     "date": "May 17, 2017 at 5:11 pm",
+     "byAuthor": false,
+     "body": [
+      "Thanks Dom, that’s the info I needed to get me going.",
+      "Jeff"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "May 17, 2017 at 10:49 pm",
+     "byAuthor": true,
+     "body": [
+      "Glad I could help"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jeff",
+   "date": "May 22, 2017 at 11:35 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dom, I noticed that on the main page, when the relays are set to AUTO, and a timer event turns on the relay, the Now status doesn’t change to on. I found in the ‘get_current_relay_states.php’ you check for a second record in the timers_override table for a ‘1’ to keep track of the relay being on in Auto mode. Do you have code to update that 2nd record? If I create the record in the db and manually put a 1 value, it does update on the webpage.",
+    "Thanks,\n\nJeff"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 23, 2017 at 1:11 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff",
+      "Bugger, looks like when I updated code for that function on \nmy github repository\n I forgot to upload the python code changes, this has now been fixed in Hydropi_main.py for both Python 2 and 3.",
+      "Changes are as follows:",
+      "Updated Def Create_Timer_Table from line 284\n\nAdded Def Current_Alarm_Relay_State from line 785\n\nUpdated def Activate_Deactivate_Relays from line 797",
+      "Hopefully the webpage will now update itself with each change of relay state.",
+      "Thanks for picking this up."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Jeff",
+     "date": "May 23, 2017 at 2:33 am",
+     "byAuthor": false,
+     "body": [
+      "Looks like great minds think alike! After I posted, I kept working on it and came up with basically the same thing as you! I did have a slightly different sql statement in the function:\n\n curs.execute(“UPDATE IGNORE timer_override SET relay_{} = {} ”\n\n “WHERE pk=2;”.format(rct, state))\n\nThen you only need to pass the function ‘rct’ and don’t need to have the extra line to format the relay name before each call to the function.",
+      "Thanks,\n\nJeff"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "May 23, 2017 at 2:49 am",
+     "byAuthor": true,
+     "body": [
+      "Good idea, glad it’s working for you"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "thomas",
+   "date": "July 6, 2017 at 2:52 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi your project is very good, but i have error on all page with foreach().\n\nlike : Warning: Invalid argument supplied for foreach() in /var/www/html/graphs.php on line 59\n\nhow i can fix it ?",
+    "thanks"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 8, 2017 at 1:15 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Thomas",
+      "My guess would be that it’s a problem between the mySQL database and the php function \nsensor_col_names.php\n, this function gets the names of the sensors and relays from the database and presents them to the webpage to populate. This function is re-used on several pages, I would check that this function is not producing an empty table as that would cause the invalid argument warning.",
+      "Hope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Chris Cook",
+   "date": "July 20, 2017 at 11:12 pm",
+   "byAuthor": false,
+   "body": [
+    "Dominic, I just wanted to say thank you for all your contributions, especially your software and the how-to’s… you have done a great job, the web interface and your python scripts have been invaluable!!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 21, 2017 at 1:19 am",
+     "byAuthor": true,
+     "body": [
+      "My pleasure Chris, glad you found them helpful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Al",
+   "date": "March 5, 2018 at 10:16 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic. Thanks for the work you put in and make accessible to others! I was able to create a simplified version (just air and pool temps) last season.",
+    "I have a new idea; seeing that you created a webcam project; have you thought about merging it into the hydropi project and display an image in the hydropi web site? You could see the temps, equipment status and the weather plus who is using the pool over the web!",
+    "Just noodling here, but the idea is something like a trail-cam so you can prevent the memory card from getting filled too quickly by image files. Store a snapshot every 10 minutes during daylight hours (both values are configurable, depending on how much storage you want to use). If pool hours are 9am to 9pm in summer, that would be 72 images that would be created daily, and a chron job could delete image files more than 48 hours old (configurable) to limit the storage use. This way you could also scroll though a day or two of “history”.",
+    "Again, I really wanted to drop a note to say thanks for your hard work. Cool stuff!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "March 6, 2018 at 10:58 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Al\n\nGlad you found the project useful, I did consider adding a camera but ended up putting it aside due to the fact that where the pi is located doesn’t make mounting a camera and seeing the pool all that easy, it also added the issue of keeping the box that it’s all contained in weather proof. In the end it was all a bit too hard for something that was, for me anyway, really just going to be a novelty."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob",
+   "date": "December 12, 2018 at 3:58 pm",
+   "byAuthor": false,
+   "body": [
+    "Wow, this looks pretty great!",
+    "Do you have any idea of the life expectancy for the ORP sensor?",
+    "The Atlas documentation states 2+ years.",
+    "It talks about a fish tank example to recalibrate once a year for the first 2 years then every 6 months after. This implies in that situation it might last for years after the first 2 years. I”d assume environments with greater chemical concentrations would reduce the life from the fish tank example.",
+    "So in your pool situation do you have an idea of the usable life the the sensor. I’m thinking about using it for a hot tub (104 degrees) so trying to get some idea of the usable life in that situation.",
+    "If anyone has any advice I’d appreciate it."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 16, 2018 at 2:57 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Rob",
+      "I can only really speak from my personal experience but I have had the ORP sensor in the pool for over 2 years now and it still appears to be going fine."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Mario",
+   "date": "August 21, 2019 at 11:37 am",
+   "byAuthor": false,
+   "body": [
+    "I suppose that you have a salt pool. Could this configure for a chlorine pool? Would be interesting to add a dispenser function to add ph increase, ph decrease or chlorine to the pool when the system detects this needs."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 21, 2019 at 1:42 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Mario\n\nYes, I have a saltwater pool but chlorine is still the disinfecting agent, it just comes from the chlorinator separating the chlorine from the salt. I imagine that with a chlorine pool you wouldn’t need the Electrical Conductivity sensor, just the ORP sensor to tell you if you have enough free chlorine in the pool. As for adding dosing functionality, I did think about it and was looking at the \nEZO pump\n to do it, but for me, it means trying to squeeze a 12V power supply into the box and the current plumbing I have would make it difficult. It’s still something that I would like to do I just need the time to work out a solution."
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

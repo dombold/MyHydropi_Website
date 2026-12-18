@@ -1,0 +1,43 @@
+{
+ "comments": [
+  {
+   "author": "Justin",
+   "date": "October 10, 2016 at 2:38 pm",
+   "byAuthor": false,
+   "body": [
+    "I had no Idea that you can host your own website on a raspberry PI. I have used a Pi for different things including, adding a front end GUI to a conference room at my job. I found this article extremely interesting, and I am looking forward to trying it in the near future."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "October 10, 2016 at 11:26 pm",
+     "byAuthor": true,
+     "body": [
+      "Thanks Justin",
+      "Glad you found it helpful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "ren",
+   "date": "July 26, 2018 at 3:31 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello! My Raspberry Pi is set to Static. I bought a domain from Go Daddy and I’m clueless as to how I should proceed. I have tried several tutorial but still unable to access using the domain I purchased. Do you have any idea? TIA!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 4, 2018 at 2:35 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Ren\n\nFirstly I would check with support at Go Daddy to make sure you have set up everything correctly there. I would then look at your router setup and make sure that you have set up port forwarding to send port 80 to the static IP address that you have set on the Pi, this will ensure that webpage requests are being directed to the correct place.\n\nHope this helps.\n\nDom"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

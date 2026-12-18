@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { sortedPosts } from '../lib/site';
+
+const posts = await sortedPosts();
+---
+
+<Base>
+  <section class="hero-intro">
+    <h1>Raspberry Pi tutorials, projects and reviews</h1>
+    <p>
+      Built around HydroPi, my Raspberry Pi pool monitor. It measures pH, ORP, salinity and
+      temperature, emails an alert when the water chemistry drifts, and runs pumps, lights and
+      waterfalls on timers through a relay board.
+    </p>
+    <p class="cta">
+      <a class="button" href="/overview/">Pool monitor overview</a>
+      <a class="button ghost" href="/getting-started/">New to the Pi? Start here</a>
+    </p>
+  </section>
+
+  <h2 class="section-title">All articles</h2>
+  <div class="grid">
+    {posts.map((post) => <PostCard post={post} />)}
+  </div>
+</Base>

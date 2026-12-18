@@ -1,0 +1,530 @@
+{
+ "comments": [
+  {
+   "author": "Dean",
+   "date": "September 26, 2016 at 7:23 am",
+   "byAuthor": false,
+   "body": [
+    "Great work, I really like this project and am considering building one for my own pool, to save time I’m wondering if you have a part listing of what is required to build the kit?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "September 26, 2016 at 10:49 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Dean",
+      "I have made a list of the parts I used to build this project \nhere\n but as you can imagine with AC power involved it can get quite country specific. Anyway I hope this helps and at least points you in the right direction.",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Blake Miller",
+   "date": "January 9, 2017 at 7:51 pm",
+   "byAuthor": false,
+   "body": [
+    "I would just like to add a water level sensor as well. I have so much evaporation in the summer I can easily lose an inch within a week, and I often forget to go out to fill the pool often enough. Without doing a lot of work to the yard, there is no means to retrofit an automatic filler to the pool, so at least a reminder would be helpful. Just not sure how I would get wiring from the sensor over to the pool controller equipment. I imagine the sensor could be in the area where the suction is located or maybe just hang over the edge of the pool."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 9, 2017 at 11:28 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Blake",
+      "Sounds like a good addition, let me know how it works out.",
+      "Dom"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Mike",
+     "date": "August 25, 2017 at 3:16 pm",
+     "byAuthor": false,
+     "body": [
+      "Looking at doing this same project, GREAT website you have here! I will be referring to it a lot!",
+      "FYI, my pool is the same way – there is no auto-filler. What you could do is once you can accurately measure the level have the RaspberryPi control a water valve plumbed into the return line to the pool. Or if you don’t want to do that, just hook the valve up to one of the “spitting frog” type fountain spitters to fill it."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Bill Skeen",
+     "date": "January 20, 2018 at 11:49 am",
+     "byAuthor": false,
+     "body": [
+      "Maybe you could adapt something like this to monitor the pool level:",
+      "http://www.instructables.com/id/Wi-Fi-Twitter-Water-Level-Sensor/"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Ganesh",
+   "date": "January 13, 2017 at 12:12 pm",
+   "byAuthor": false,
+   "body": [
+    "Really great project, I like HW arrangement and Web design…"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 15, 2017 at 1:18 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks, glad you found it interesting, this was about my 3rd attempt at getting a webpage that I liked, the 1st was pure HTML and looked pretty bad. Slowly learning more"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "karime",
+   "date": "June 10, 2017 at 5:32 pm",
+   "byAuthor": false,
+   "body": [
+    "Really good project. impressed.",
+    "Good job!!!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 11, 2017 at 9:38 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "JW",
+   "date": "June 10, 2017 at 7:02 pm",
+   "byAuthor": false,
+   "body": [
+    "Brilliant project. Thanks for sharing! Do you have a forum for group topics and discussions for others who want to build what you’ve documented?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 11, 2017 at 9:40 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks JW, sorry no forum but if you have any questions I’m more than happy to try and help, you can reach me via contact page."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jeff Field",
+   "date": "June 22, 2017 at 3:15 am",
+   "byAuthor": false,
+   "body": [
+    "Hello Dom,\n\nMy Hydropi project is progressing along quite nicely. I’m designing up a custom case to hold all the components, which I will then 3d print. I’ve customized it quite a bit, with 3 temp sensors, and control of my heater too. One thing I have added is a pressure sensor, which I can use to monitor the filter outlet pressure, I will have it send me an email when the filter needs to be backwashed. I used the method and parts shown here: \nhttp://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/\n\nThought maybe you would be interested in this, give you something to do in your off season!",
+    "Jeff"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 22, 2017 at 8:56 am",
+     "byAuthor": true,
+     "body": [
+      "Great idea, i’ll have to look into it."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "kazanjig",
+   "date": "August 2, 2017 at 4:23 pm",
+   "byAuthor": false,
+   "body": [
+    "Would it be possible to provide push-button control of each pool system (either via momentary switch or a keyboard) for control at a service panel by a pool maintenance person or non-techie?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 6, 2017 at 11:47 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi\n\nYou could connect some buttons to provide manual control of the relays instead of using the webpage another option would be to add a touchscreen to the enclosure that houses the Raspberry Pi to allow for easy accesses for others."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Bill Skeen",
+   "date": "January 20, 2018 at 11:52 am",
+   "byAuthor": false,
+   "body": [
+    "Best DIY pool controller project I’ve been able to find to date. Ordering parts now."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 23, 2018 at 11:39 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks Bill, really appreciate that."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Ron Tanner",
+   "date": "March 9, 2018 at 2:15 pm",
+   "byAuthor": false,
+   "body": [
+    "Quick question. I am having a new pool installed and working on the piping diagram with the pool builder. In your photo showing the sensors I do not see any check-valves. How do you keep the ORP and pH sensors wet after turning off the pump or cleaning the pump screen?",
+    "Great Project."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "March 13, 2018 at 9:43 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Ron\n\nThe pool uses a sand filter so cleaning generally just involves back-washing, as for the check valves the system doesn’t really need them as it is air tight and so when the pump is turned off the water just stays in place. If I know that the sensors are going to be out of the water for a long period of time I simply remove them and put them back in the storage solution they came in."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Ron",
+     "date": "March 15, 2018 at 7:22 pm",
+     "byAuthor": false,
+     "body": [
+      "Thanks for the response. Makes sense. I will be using a cartridge filter and the inlet and outlet are not on top and I do not know how much water will stay between the filter and the pump. I think I will have the pool builder put a length of pipe with two unions on the output side of the filter using 45’s to create a dip in the line prior to returning to the pool. This would remove the need for the check valves and also filter the water. This should keep the sensors cleaner and wet all the time.",
+      "Thanks for creating this project.\n\nI know it took a lot of time and sharing with the world is a great way to give back.",
+      "Kind Regards\n\nRon T."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "March 17, 2018 at 10:35 pm",
+     "byAuthor": true,
+     "body": [
+      "Thanks Ron"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Ross",
+   "date": "April 3, 2019 at 6:13 pm",
+   "byAuthor": false,
+   "body": [
+    "Do you have a wiring diagram for your project?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 22, 2019 at 2:54 am",
+     "byAuthor": true,
+     "body": [
+      "Sorry Ross",
+      "I don’t have a circuit schematic that I can upload"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Brian Brandaw",
+   "date": "May 2, 2019 at 4:39 pm",
+   "byAuthor": false,
+   "body": [
+    "I love the project! I plan on adding some features from this project to my existing Pi that is monitoring temperature and salt level in my water softener.",
+    "I’m interested in the fittings you used to insert the probes into the pipe. The tee looks like a standard reducing tee with a threaded outlet, but where did you find the threaded insert that holds the probe into the pipe?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 22, 2019 at 2:47 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Brian",
+      "I bought them from the \nAtlas Scientific\n Website"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jason",
+   "date": "May 31, 2019 at 11:18 pm",
+   "byAuthor": false,
+   "body": [
+    "Great project! I have been looking for something like this as a jumping off point. I will probably combine this with some other code to control my pool pump and salt water generator via RS-485.",
+    "I notice on the parts list you call out 2 of the Atlas Scientific voltage isolators, but your pictures appear to use three. Can you confirm this? i.e. are you using one for each sensor?",
+    "Also, I noticed your articles on connecting the sensors do not mention the voltage isolators. Do you consider this optional or was this added later? I can see using these if the voltage reference were different between the sensors, is this the case? I have never worked with the Atlas Scientific probes so I was curious about the reasoning behind the isolators.",
+    "Thanks\n\nJason"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 1, 2019 at 12:18 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jason",
+      "I used an isolator on each probe out of caution as I don’t think the pH sensor requires one. Atlas Scientific actually build the isolation into the \ncarrier boards\n now so it’s not really an issue, as for if it is actually required, read page 7 of this \nAtlas Scientific datasheet\n which explains why it is needed.",
+      "Hope this helps."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Jason",
+     "date": "June 1, 2019 at 3:26 pm",
+     "byAuthor": false,
+     "body": [
+      "Thanks, that helps a lot. I found this carrier board that looks like it may simplify things:",
+      "https://www.atlas-scientific.com/product_pages/components/tentacle-t3.html"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Enrico",
+   "date": "June 18, 2019 at 3:35 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi,\n\ngreat project. your code run also without power relay? for the beginning i dont want to connect relays to my version.",
+    "You connected the sensors (like PH) direct to filter cycle or you use a bypass for a controlled water flow level?",
+    "Enrico"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 18, 2019 at 11:06 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Enrico",
+      "The easiest way I can think of is to set the \noutput pins variable\n to an empty set {}, this should mean that the relay code won’t execute. If that doesn’t work then you will need to remove the relay code from the program completely. I have connected my sensors directly into the incoming plumbing of the filter, no bypass."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jason Yates",
+   "date": "June 19, 2019 at 11:20 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "Are you using this on a salt water pool? I am guessing you are since you are checking for salinity? It looks like you are converting EC to PPM by multiplying by 0.67. I have read that .55 is better for saltwater pools.",
+    "I am certainly no chemist, I just was curious if this was something you have already looked at determined .67 was the way to go. I have the sensors installed and functioning and am using .55 as a multiplier and it matches closer to the water testing I have performed at my local pool store. The place I got this info from was here:",
+    "https://www.researchgate.net/post/Hi_is_there_any_way_one_can_estimate_salinity_from_EC_TDS_and_chlorinity_chloride_concentration_in_freshwater",
+    "Thanks for posting all of this info. It has been a great help."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 21, 2019 at 9:02 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jason",
+      "Glad you’re finding the info helpful.\n\nI was working off the formula TDS (mg/L)= EC(us/cm) x 0.67 that I found while researching. In the beginning, I also played with the conversion factor a bit to try an get more accurate readings but in the end, this worked for my pool.\n\nIf you’ve found that .55 works for you, that’s great."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Zazie",
+   "date": "September 11, 2019 at 6:35 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "Very impressed by all the work you’ve done and shared, impressive!",
+    "I realize you already shared info on the probe pipe fittings from \nhttps://www.atlas-scientific.com/product_pages/components/pipe_fitting.html\n, however their website only references 1/2″ and 3/8″ pipe size. Looking at your pictures it looks to me that your pipes are 1 1/2 “, is that correct? If so which size from Atlas Scientific did you use? thanks a lot!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "September 12, 2019 at 5:04 am",
+     "byAuthor": true,
+     "body": [
+      "In the end, I just used the black sensor mounts from Atlas Scientific and the pipe fittings I got from a local plumbing store."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Thomas",
+   "date": "November 13, 2019 at 4:03 pm",
+   "byAuthor": false,
+   "body": [
+    "How would you modify the code so there are user input set points for the pH, ORP, and when the sensor reading falls outside of that value it triggers a relay. Great program but am looking more at creating a chemical controller opposed to a pool automation system"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "November 30, 2019 at 8:40 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Thomas\n\nYou could modify the code around the section that sends an email, that way you could monitor the sensor readings and then trigger a relay instead of sending an email. This would involve quite a few modifications however as the email is sent only periodically (eg. every 2 days)."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jeff Richard",
+   "date": "November 20, 2019 at 11:36 pm",
+   "byAuthor": false,
+   "body": [
+    "Love the site, great ideas. I’ve been building something similar for indoor environment management. Was looking to start introducing the PH and ECC sensors into the system I have. Was wondering how you like the Atlas Scientific probes now that you have been using them for a while? Any problems? Surprises? Thanks again for sharing your work, truly inspiring!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "November 30, 2019 at 8:50 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff\n\nThe sensors have actually gone quite well, in the time that I have been running the system the only thing that has failed is one EC circuit board, it just stopped taking reading one day, not sure why. I just replaced it and the system was working again."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Gregg Palmer",
+   "date": "December 31, 2019 at 5:29 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi there. My wife and I have recently moved into an older home that has a pool. I have been working on automating the home. The pool has an old remote control system and I got to thinking about changing out the control for something a bit more modern and flexible. I recently started playing around with a Raspberry Pi and Home Assistant and got to thinking if I could change out the control with something along that line and ended up on your website. Amazing job. I was wondering if your pool has a variable speed pump and how you implemented that? If not, have any ideas on a controller?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 5, 2020 at 3:30 am",
+     "byAuthor": true,
+     "body": [
+      "My pump is variable speed but is controlled manually so it’s not something that I have looked to integrate, depending on your remote you could look at perhaps controlling your pump with an \nRF Transmitter\n like this."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Nick xaritos",
+   "date": "January 16, 2020 at 9:07 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello, your project is excellent. The email alerts are totally blank without a text body. Can you help me?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 3, 2020 at 2:09 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Nick\n\nMake sure that you are importing the correct file to fill the text body, read this \narticle\n for a more detailed process."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Sean",
+   "date": "April 28, 2020 at 5:13 pm",
+   "byAuthor": false,
+   "body": [
+    "Awesome and inspiring project! I already have an AquaRite T-Cell-15 salt water pool chlorine generator. I was wondering if your current setup would work w/ this kind of cell? If not, what cell do you recommend? Is your current relay setup/sw set up to control a chlorine generator for salt pools? I looked at your parts list and don’t see any chlorine generators. If I can figure out how to use my current cell and figure out how to control my variable speed pump (or at least have two different fixed speeds) then I am ready to do this.. 🙂"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 24, 2020 at 1:18 pm",
+     "byAuthor": true,
+     "body": [
+      "Sorry Sean\n\nThis is a fairly simple program that really just monitors the pool conditions rather than actively managing it, it doesn’t provide any control over multi-speed pumps or automatically increase/decrease the output of a chlorine generator."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Stephane Beausoleil",
+   "date": "May 31, 2020 at 3:34 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi, Just skimmed over you project. And this is exactly what I am looking for. Thanks for all the hard work. How much did you spend on this project so far? I want to plan my work and a budget. and where did you buy all your parts. (Except the pi of course)"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 7, 2020 at 9:28 am",
+     "byAuthor": true,
+     "body": [
+      "The parts were purchased from various online electronics and hardware stores, the sensors I bought directly from the Atlas Scientific website."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Chris",
+   "date": "June 21, 2020 at 9:43 pm",
+   "byAuthor": false,
+   "body": [
+    "Just came across this website when searching for a raspberry pi project to manage pool chems etc.. I have an extra rpi3b. I think I just found my next project.",
+    "thanks for all the leg work you already put into building this and sharing how you did it!",
+    "Thanks a Ton!",
+    "~Chris"
+   ],
+   "replies": []
+  },
+  {
+   "author": "BV",
+   "date": "August 23, 2020 at 1:56 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic\n\nThis is one of the few complete and well thought out systems I have seen on the net. And the fact this was done 5 years ago is just amazing!.",
+    "Im planning to build something similar but with NodeMCU linked to HASSIO + Homekit.",
+    "Im curious to know more about the plumbing pieces how you managed to keep the ORP/PH/Temperature controllers part of the plumbing. Can you share more details/links about that? Particularly where did you get those sealed NPTs that hold these sensors."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 27, 2020 at 8:16 am",
+     "byAuthor": true,
+     "body": [
+      "The plumbing parts I got from a local reticulation shop, the NPT’s I ordered from \nAtlas Scientific"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "BV",
+   "date": "August 23, 2020 at 3:56 pm",
+   "byAuthor": false,
+   "body": [
+    "Another Question: What motor/pump do you use for the Acid dosing?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 27, 2020 at 8:17 am",
+     "byAuthor": true,
+     "body": [
+      "I don’t do any acid dosing, the system was just set up to monitor not really to make any changes"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

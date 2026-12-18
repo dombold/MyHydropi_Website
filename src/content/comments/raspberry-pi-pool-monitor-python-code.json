@@ -1,0 +1,382 @@
+{
+ "comments": [
+  {
+   "author": "Jeff",
+   "date": "September 12, 2016 at 4:55 am",
+   "byAuthor": false,
+   "body": [
+    "Hello Dominic,\n\nI am using 3 DS18B20 Temperature Sensors, 1 for pool temp, 1 for air temp and 1 for heater temp. I created temp_2 and temp_3 in the sensors variable, but it only reads the temp_1 sensor and puts that value in all 3 rows in the db? How do I modify to read the temp_2 and temp_3 sensors. I gave them all unique names.",
+    "Thanks,\n\nJeff"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "September 12, 2016 at 5:22 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jeff,\n\nIt’s not you it’s me, Looks like I still had the function – read_1_wire_temp_raw() hard coded with “temp_1” from the sensors dictionary, try changing the following lines and that should pass the right temp sensor name variable through, let me know if this helps.",
+      "Line 468 – def read_1_wire_temp_raw(temp_num):\n\nLine 470 – f = open(sensors[temp_num][“ds18b20_file”], ‘r’)\n\nLine 479 – def read_1_wire_temp(temp_num):\n\nLine 481 – lines = read_1_wire_temp_raw(temp_num)\n\nLine 485 – lines = read_1_wire_temp_raw(temp_num)\n\nLine 534 – sensor_reading = (round(float(read_1_wire_temp(key)),",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob",
+   "date": "January 5, 2017 at 9:34 pm",
+   "byAuthor": false,
+   "body": [
+    "Awesome website. Thanks for sharing! I like the way to you have the process running continually and modify the params using sql."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 5, 2017 at 10:56 pm",
+     "byAuthor": true,
+     "body": [
+      "Thanks Rob"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob",
+   "date": "January 6, 2017 at 11:57 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,\n\nAgain, thanks for such a great website!\n\nI modified the following line:",
+    "if loops == time_between_readings:",
+    "to",
+    "if loops >= time_between_readings:",
+    "in the main section of code and also in the loop check of the pause timer and email timer. We had problems setting the params really low to watch it work and the loops variable was larger than what we set the “Read Sensors Every” value to."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 8, 2017 at 2:02 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Rob",
+      "nice to know that you’re finding this useful, makes it worth the effort to write it all.",
+      "Dom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Dom",
+   "date": "February 10, 2017 at 3:35 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "I’ve got a few atlas sensors (Temp, pH, & EC) connected to my pi via a power isolated USB/FTDI board: \nhttps://www.atlas-scientific.com/product_pages/components/usb-iso.html",
+    "I’m trying to modify your code to connect to the sensors with this interface, instead of i2c, but my programming knowledge is fairly limited.",
+    "Is this something you’ve tried? Any help or guidance you can provide is greatly appreciated!",
+    "BTW, my name is also Dominic. 🙂"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 11, 2017 at 3:41 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Dom",
+      "I haven’t actually tried to connect the sensors with anything but I2C but a good place to start for FTDI is this \ndocument\n. It describes all the modules and setup you need to perform on your Pi to get the sensors reading from the USB ports, it also provides scripts to read the sensors from FTDI, I2C and UART, you need to run their FTDI program first to get the serial numbers.",
+      "I don’t actually have the USB board that you have so I can’t test the code with FTDI, but I have had a go at rewriting just the sensor reading/MySQL storage script. The original code is \nhere\n and the FTDI version is \nhere\n. Hopefully by comparing you can see the changes I have made, you need to enter the serial numbers of your sensors to the “sensors Ordered Dictionary” variable (from line 314, currently set to 1) and enter you MySQL login details (from line 358).",
+      "Let me know how it goes either way.",
+      "Good Luck"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Matthew Conklin",
+   "date": "January 14, 2018 at 8:25 pm",
+   "byAuthor": false,
+   "body": [
+    "Hey Dominic,",
+    "I have got everything set up and ready for the Pi to start monitoring the sensor i have set up. I followed all the instructions and I am getting a error on the start up of the monitor. It can not find the SQL module in either python 2 or 3. Can you assist?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 15, 2018 at 8:59 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Matthew\n\nWithout actually seeing the error report I’m assuming that you have the MySQL modules installed. My guess would be that you need to execute the following command to load the python-mysqldb package to allow python to interact with MySQL.\n\nsudo apt-get install python-mysqldb\n\nYou can see a more detailed summary towards the bottom of this \npage\n\nHope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jason Lorah",
+   "date": "March 26, 2018 at 6:40 pm",
+   "byAuthor": false,
+   "body": [
+    "Hey Dom,\n\nbig fan of your work. Which file needs to be edited for the sensors to upload to the db?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "March 27, 2018 at 10:09 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jason\n\nThe file \nHydropi_Main_py3.py\n sets the sensors that are used. at line 869 there is a ordered dictionary variable called sensors, any sensor with the attribute \nis_connected\n set to “true” will be added to the database."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jason Lorah",
+   "date": "April 12, 2018 at 3:34 pm",
+   "byAuthor": false,
+   "body": [
+    "What do you have to change to have multiple sensors of the same type?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 21, 2018 at 10:40 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Jason\n\nAt about line 870 in the code there is a “sensors” dictionary, here you can change/add the sensors of the same type you just need to change the sensor, upper and lower alert names to something unique for each of your sensors."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jason Lorah",
+   "date": "April 12, 2018 at 7:22 pm",
+   "byAuthor": false,
+   "body": [
+    "Dom, My EC sensor is returning the 10,000 value to the db even though it’s giving me good values when I run it from the command prompt. Any ideas on how to fix that?\n\nAlso sorry I’m bombarding you with questions lol",
+    "Thanks so much\n\nJason"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 21, 2018 at 10:42 am",
+     "byAuthor": true,
+     "body": [
+      "Not to sure why that would be happening as the code to read the sensors is exactly the same, the only difference is that instead of printing the value to the screen it get saved to the database."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "John",
+   "date": "April 24, 2018 at 4:51 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "I’m very excited about putting together a modified hydropi heavily based on what you have already done. I probably won’t be able to get to a functional state for another month as I haven’t even ordered the equipment yet. I have a couple changes I’m planning to make and will post back later including some “ghetto chatops” integration with Slack as a replacement for email notifications if that’s alright with you. I will not modify your code without permission, but I’ll gladly post the alternative I come up with later with your blessing. In my mind, having a pool channel on a given workspace then using the Slack webhook APIs to post the same formatted information to it instead of email would be a fun alternative. There are many ambitious goals shortly thereafter, but I don’t want to get ahead of myself.",
+    "Cheers and thanks for putting this thing together,\n\nJohn"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 30, 2018 at 1:03 am",
+     "byAuthor": true,
+     "body": [
+      "Hi John\n\nSounds like a great idea, please feel free to modify and update the code in anyway that works best for you and what you want to achieve."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Richard",
+   "date": "April 30, 2018 at 2:18 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic\n\nI stumbled over HydroPi while researching a raspberry pi webserver to monitor + control the custom automation on my swimming pool (Arduino controller for a solar heating system).\n\nI plan to use it as a base and modify to suit, it looks like your project is going to save me a ton of work, thanks very much for sharing it!\n\nCheers\n\n Richard"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "May 1, 2018 at 8:26 am",
+     "byAuthor": true,
+     "body": [
+      "My pleasure Richard, hope it helps"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jon Wawra",
+   "date": "June 1, 2018 at 12:20 pm",
+   "byAuthor": false,
+   "body": [
+    "Can you explain where you have located the python code on the pi and how you start the python script on boot? Thank you so much for all the write ups!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 9, 2018 at 1:51 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Jon\n\nIn my case I made a directory called hydropi in the /home/pi/ directory of the raspberry pi, the website files should be placed in the /www/html folder to work properly.",
+      "I haven’t written anything yet on triggering the script automatically but the easiest way I have found is to use the Crontab feature of Raspian, \nthis post\n provides a really good summary.\n\nHope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Ron Tanner",
+   "date": "June 27, 2018 at 4:48 pm",
+   "byAuthor": false,
+   "body": [
+    "I am not a python programmer. What would be the easiest way to add the ability to turn on more than one relay based on a timer in the database. I need to turn on my pump and water feature based on a timer in the database.",
+    "Any help would be greatly appreciated."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 8, 2018 at 10:55 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Ron\n\nLine 954 of \nthe program\n lets you set the GPIO pins that you use for the relays, by adding more pin numbers you can control more relays. It’s currently set to use 4 relays but you can customise the code to use more or less and the program will setup the database entries. Line 955 lets you set the number of start and stop times for each relay so if you have 2 GPIO pins configured then there should be 2 time entries."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Patrick Brennan",
+   "date": "July 15, 2019 at 4:58 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "I really like this project and I am investigating whether to follow your lead and do this on my own pool. It does appear as though the web server is completely open, i.e. there is no authentication mechanism, and therefore anyone who knows the web address can visit the page and access all the controls. Can you confirm that this is true?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 16, 2019 at 4:10 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Patrick\n\nI wasn’t too worried about security for myself so I just used the inbuilt Apache utility “HTPasswd” to force any access to the site to be challenged with a password, you can read about it towards the bottom of this \npage\n\nHope this helps"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Patrick M Brennan",
+     "date": "July 20, 2019 at 4:55 am",
+     "byAuthor": false,
+     "body": [
+      "OK, I missed the Apache authentication code on my first couple of read-throughs. My mistake! Thanks for pointing it out. This site is really high quality and I am thoroughly enjoying it. Thank you so much for posting it!"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "July 20, 2019 at 10:22 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks, glad you’re finding it useful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Andrew Wasielewski",
+   "date": "July 21, 2019 at 9:15 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "Many thanks for documenting all this and providing the Python code. I have just finished building one to monitor water quality in our pool using Atlas temp., pH and ORP sensors and a RPi 3B+ running Fedora Server 30 aarch64. I’m aiming to get sensor logging working first and then move on to add relays – initially to control pump and heater, and later on possibly pool lights and automatic chlorine dosing.",
+    "In Hydropi_Sensors_py3.py around line 350 there is a line in read_sensors()\n\n device.query(“T,” + str(ref_temp))\n\nwhich sets the ref. temp. as it polls each sensor (other than temp. and EC) in turn. However this isn’t supported by the ORP sensor, which returns and error which crashes the program:",
+    "Traceback (most recent call last):\n\n File “./Hydropi_Sensors_py3.py”, line 460, in\n\n read_sensors()\n\n File “./Hydropi_Sensors_py3.py”, line 350, in read_sensors\n\n device.query(“T,” + str(ref_temp))\n\n File “./Hydropi_Sensors_py3.py”, line 131, in query\n\n return self.read()\n\n File “./Hydropi_Sensors_py3.py”, line 116, in read\n\n return “Error ” + str(ord(response[0]))\n\nTypeError: ord() expected string of length 1, but int found",
+    "Ideally the code would have conditional logic so this is only applied to the pH sensor. As it is it isn’t a big problem for us as the heater thermostat keeps the temp. pretty stable so we can set ref_temp directly in the code. NB: Our line nos. may differ slightly to the original due to other code edits.",
+    "Thanks again,\n\nAndrew"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 22, 2019 at 1:12 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Andrew",
+      "Thanks for the feedback, I think that the reason for this is that my ORP EZO circuit is from back in 2016 and the firmware has changed since then, I am running version 1.7 (Command – I,?). It seems that the temperature compensation command has been removed in newer versions, I’ll look into whether the firmware can be updated and then update the code."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Steven Shanks",
+     "date": "September 10, 2019 at 7:25 pm",
+     "byAuthor": false,
+     "body": [
+      "Hi Dominic/Andrew,",
+      "Looking for a way to mod the code to get round the ORP firmware issue, as my setup is throwing the same error as above. Any pointers? I’m quite new to python and the pi, and I’m stumped.",
+      "Thanks\n\nSteven"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "September 11, 2019 at 12:00 pm",
+     "byAuthor": true,
+     "body": [
+      "Just add an “if” statement above the device query to make sure it only updates the ph sensor",
+      "if value[“name”] == “ph”:\n\n device.query(“T,” + str(ref_temp))",
+      "You should find it in the sensor_manager.py script line 202",
+      "I have updated it on the latest code on \nGithub\n so it shouldn’t be an issue anymore."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Andrew Wasielewski",
+   "date": "July 23, 2019 at 4:17 am",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,",
+    "Looks like ORP EZO firmware is ver. 2.10",
+    "Enter command: i,?\n\nCommand succeeded ?I,ORP,2.10",
+    "Andrew"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 23, 2019 at 9:19 am",
+     "byAuthor": true,
+     "body": [
+      "Yep, looking at the documentation that seems to be the latest."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "John",
+   "date": "October 22, 2019 at 4:22 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello, I am working on a school engineering project and my knowledge with the I2C protocol is very limited. I have atlas sensors and would like to create a script that polls certain addresses and creates a variable with the number it receives after the polling. Im uploading these values to Firebase and I have that script written already. Perhaps I could alter the code from sensor manager and hydropi variables to achieve this? However I am struggling with this part, any help would be appreciated, maybe just a pointer in the right direction, thank you."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "October 30, 2019 at 2:54 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi John\n\nI would use the original Atlas Scientific code which you can find \nhere\n as a starting point. Change line 134 from print(device.query(“R”)) to x = device.query(“R”), then rather than printing the result to the screen it will save it to variable x. To confirm that your result is saved to x add the line print(x) below it. Once you have the variable saved you can then upload it to Firebase. Hopefully, this will get you started, if you need any more help just email directly from the \nContact Page"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

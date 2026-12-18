@@ -1,0 +1,163 @@
+{
+ "comments": [
+  {
+   "author": "Kenny Lee",
+   "date": "August 31, 2016 at 1:23 pm",
+   "byAuthor": false,
+   "body": [
+    "I used to be an embedded system designer. Interfacing I2C devices used to involve coding at the lowest level, i.e. driving the I2C pin itself. I’ve got an RPi2 with me but I haven’t really started anything on it. I suppose it doesn’t involve any low-level coding anymore? Maybe just a line of code/script to initialise and read the values?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 31, 2016 at 2:00 pm",
+     "byAuthor": true,
+     "body": [
+      "Thanks Kenny",
+      "The Pi’s make it incredibly easy to add these sensors, just enable the I2C functionality from the \nconfiguration menu\n and they are virtually Plug and Play. Atlas Scientific even provide the python code to get you started."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Rob",
+   "date": "January 5, 2017 at 9:42 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,\n\nGreat website! I really appreciate you putting this all together with really easy to follow directions and sample code. I had a question about the manually switching to I2C mode. You say to connect the PGND to TX but the graphic shows (which I think is correct) PRB to TX. Is this a typo?\n\nThanks,\n\nRob"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "January 5, 2017 at 11:00 pm",
+     "byAuthor": true,
+     "body": [
+      "Yep your right, all fixed now\n\nThanks Rob"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "tayyab",
+   "date": "June 14, 2017 at 10:33 am",
+   "byAuthor": false,
+   "body": [
+    "I was confused about switching to i2c mode, now solved…. thanks"
+   ],
+   "replies": []
+  },
+  {
+   "author": "Amber",
+   "date": "June 19, 2018 at 7:57 pm",
+   "byAuthor": false,
+   "body": [
+    "Do you perhaps know how to take the data collected and store it for later use?"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 20, 2018 at 1:25 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Amber\n\nThe historical data is saved to the mysql database, I only use it to create the graphs."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Amber",
+     "date": "June 20, 2018 at 6:06 pm",
+     "byAuthor": false,
+     "body": [
+      "The data logger isn’t actually saving data that I can see so I’m just trying to find my way around. Thanks!"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "June 21, 2018 at 9:25 am",
+     "byAuthor": true,
+     "body": [
+      "If the readings aren’t being saved then I would check your login details to the database and make sure that you are successfully connecting, if it’s not that then check that the all the database names that the python script is executing commands on match, the program should take care of this for you if you have set the sensors variable correctly in the script so that it knows what to create."
+     ],
+     "replies": []
+    },
+    {
+     "author": "Amber",
+     "date": "June 22, 2018 at 6:02 pm",
+     "byAuthor": false,
+     "body": [
+      "Thank you for being so patient with me. I am very new to all of this. Is the mysql database included in this particular code or is it separate?"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "June 22, 2018 at 11:33 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Amber\n\nCreating the MySQL database is covered in \nthis post\n and you can manage it using \nphpmyadmin\n. In the code that can be found \nhere\n, lines 218 through to 466 create the required tables in the database however what is created depends on your settings in the variables section of the code in lines 863 through to 961. It will only create table data for sensors that are set to “is_connected”: True” and relay/datetime pairs for the number of relays that are specified in lines 948 and 949.\n\nHope this helps\n\nDom"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Amber",
+   "date": "June 20, 2018 at 6:04 pm",
+   "byAuthor": false,
+   "body": [
+    "Have you been able to save the data that you record? I am very new to this type of work but I am attempting to save and retrieve data that is collected using the probes. Thank you for your time."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "June 21, 2018 at 9:20 am",
+     "byAuthor": true,
+     "body": [
+      "Yes I have, the python program should take a reading from your sensor and then save it to the database."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Park",
+   "date": "August 7, 2019 at 10:12 am",
+   "byAuthor": false,
+   "body": [
+    "Thank you for posting. As you use the code you posted on the post, index error appears in info. Please tell me how to fix it. I’d appreciate it if you’d let me know."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 7, 2019 at 1:48 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi\n\nI think I have spotted the error, in line 29 change\n\nstring += “/00” to\n\nstring += “\\00”\n\nand that should fix it, if not get the code directly from \nGithub"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Park",
+     "date": "August 8, 2019 at 6:44 am",
+     "byAuthor": false,
+     "body": [
+      "Thank you very, very much. This allows the sensor to function well. I was so sad that I couldn’t fix it all day yesterday Thanks to your comments, I was able to succeed. Thank you very, very much. 🙂"
+     ],
+     "replies": []
+    },
+    {
+     "author": "Dominic",
+     "date": "August 8, 2019 at 11:42 am",
+     "byAuthor": true,
+     "body": [
+      "Glad you got it all working, I’ve fixed up the error now, thanks for pointing it out"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

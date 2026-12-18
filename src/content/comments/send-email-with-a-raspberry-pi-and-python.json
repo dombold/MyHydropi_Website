@@ -1,0 +1,182 @@
+{
+ "comments": [
+  {
+   "author": "Heathguy33",
+   "date": "August 31, 2016 at 1:28 pm",
+   "byAuthor": false,
+   "body": [
+    "This is great. I have been trying to figure out how to use this for the longest time. This is a long and extensive review. It really helped me out a lot. I will bookmark your site and share it on my social media sites.",
+    "Thanks"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "August 31, 2016 at 2:03 pm",
+     "byAuthor": true,
+     "body": [
+      "Thanks",
+      "Glad you found it helpful, I tried to provide as many different options as I could think of"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Jack Dean",
+   "date": "February 25, 2017 at 12:36 am",
+   "byAuthor": false,
+   "body": [
+    "I think this is the best article I have found on sending an email from python. I used it to send a text alert to my iPhone if a certain condition occurred while running a program.",
+    "Thanks again."
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 25, 2017 at 2:34 am",
+     "byAuthor": true,
+     "body": [
+      "Thank Jack, always nice to hear back that someone found it useful"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Peter K.",
+   "date": "April 23, 2017 at 5:42 pm",
+   "byAuthor": false,
+   "body": [
+    "Awsome post!",
+    "I was looking for something to send backup files from Raspberries. It works gr8.",
+    "Thank you so much!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "April 24, 2017 at 4:28 am",
+     "byAuthor": true,
+     "body": [
+      "Thanks Peter",
+      "Really appreciate that"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Nathanial",
+   "date": "July 4, 2017 at 7:25 pm",
+   "byAuthor": false,
+   "body": [
+    "So is this all that needs to be out into the python file to have it send the email. I have been running this by itself and it’s done nothing so far"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 5, 2017 at 4:47 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Nathanial\n\nSorry to hear that it isn’t working you, If you drop me a message via my \ncontact page\n with a bit more information about the problem I’d be happy to try and work it out with you."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "vik",
+   "date": "December 2, 2017 at 8:28 pm",
+   "byAuthor": false,
+   "body": [
+    "One of the very few pages with terrific information.\n\nThanks\n\nVik"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "December 5, 2017 at 10:11 am",
+     "byAuthor": true,
+     "body": [
+      "Glad you found it helpful Vik"
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Eni",
+   "date": "May 25, 2018 at 9:54 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello\n\nI would like to autoforward received emails and add signature to them.\n\nIts for a printer.\n\nIs it possible ?"
+   ],
+   "replies": [
+    {
+     "author": "admin",
+     "date": "May 31, 2018 at 8:31 am",
+     "byAuthor": false,
+     "body": [
+      "Hi, it probably is but it’s not something that I have ever looked into, I would suggest that you maybe look at a custom python email library like \npyzmail\n, they may provide a solution to your problem."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Shehu Bello",
+   "date": "July 10, 2018 at 11:52 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello,\n\nHow do I install the smtplib package ?\n\nthanks"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 12, 2018 at 1:38 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi there is no need to install the smtplib package as it is a native library in Python. All that you need to do is place the following line at the top of your code\n\nimport smtplib\n\nand the functions will be available for you to use in your script."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "JayK",
+   "date": "July 13, 2019 at 1:21 am",
+   "byAuthor": false,
+   "body": [
+    "It was a great help. I combined it with the camera and motions tutorials and made a cat-cam. 🙂 My son who is away at college and misses his cat loves it!"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 14, 2019 at 11:25 am",
+     "byAuthor": true,
+     "body": [
+      "Sounds great Jay, glad you were able to combine all those tutorials successfully to get what you really wanted."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Aleksandr",
+   "date": "October 8, 2019 at 12:15 pm",
+   "byAuthor": false,
+   "body": [
+    "Hello!\n\nVery useful tutorial!\n\nCould you, Dominic, tell how to sent an email with few attachments?\n\nThanks"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "October 15, 2019 at 1:04 pm",
+     "byAuthor": true,
+     "body": [
+      "Hi Aleksandr",
+      "If you want to send more than 1 attachment at a time try this \ncode\n, the only requirement is that the attachments all have to be located in the same folder.\n\nHope this helps"
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

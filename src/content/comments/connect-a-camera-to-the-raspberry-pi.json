@@ -1,0 +1,64 @@
+{
+ "comments": [
+  {
+   "author": "greg smyth",
+   "date": "February 15, 2017 at 10:39 pm",
+   "byAuthor": false,
+   "body": [
+    "Hi Dominic,\n\nI had no idea what a Rasberry Pi was, but on further investigation through your website, it appears to me to be a modern version of the motherboard. Is this the case? I have rebuilt a few computers in my time, and the motherboard was always the centre of the unit, you just had to add a hard drive, power supply etc., any external devices would just be added with a cable.\n\nCould you not do all the things that a Rasberry Pi does, by using a normal laptop/tablet, with the right software added? They come with a camera included.\n\nCheers"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 16, 2017 at 12:46 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Greg",
+      "The Raspberry Pi is a cheap ($35) all in one System on a Chip (SOC) computer designed to be used to learn about computing, coding and all the things that go into a modern computer, so yes a laptop would do all of these things but the Pi is about learning and cheaply implementing your own ideas and projects."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Robert Junk",
+   "date": "February 20, 2017 at 9:18 pm",
+   "byAuthor": false,
+   "body": [
+    "great article! I love how organized your information is and how easy it is to understand as I am new to Raspberry PI. This is pretty cool and it appears not very expensive.I just like the whole concept behind it. Pretty cool technology that allows you to learn which is pretty cool"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "February 21, 2017 at 1:35 am",
+     "byAuthor": true,
+     "body": [
+      "Yep the Pi does make it easy to experiment and learn."
+     ],
+     "replies": []
+    }
+   ]
+  },
+  {
+   "author": "Alex Garcia",
+   "date": "July 6, 2017 at 12:12 pm",
+   "byAuthor": false,
+   "body": [
+    "I have had a raspi zero w since January and I’m putting it in an old time camera. I have looked and failed at finding a code that will take a pic when I push the button. They all either don’t work at all or stop running after the pic is taken. I have added a power down code so I can use it without a mouse. I just can’t find the code I’m looking for. Can you or anyone in the Pi nation help point me in the right direction.\n\nThanks, Alex"
+   ],
+   "replies": [
+    {
+     "author": "Dominic",
+     "date": "July 8, 2017 at 3:50 am",
+     "byAuthor": true,
+     "body": [
+      "Hi Alex",
+      "Try this little python 3 program, \nbutton_camera.py\n, you just need to connect the button between a gpio pin (set to 27 in the code) and 3.3V pin, set where you want to store the images and it will create the folder, name and save each image. If you hold the button down it will take a photo every second but you can set timing to your own preference.",
+      "Hopefully this is what your looking for, let me know how it goes."
+     ],
+     "replies": []
+    }
+   ]
+  }
+ ]
+}

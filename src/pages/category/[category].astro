@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { allCategories, categoryName, sortedPosts } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const posts = await sortedPosts();
+  return allCategories()
+    .map((category) => ({
+      params: { category },
+      props: { posts: posts.filter((p) => p.data.categories.includes(category)) },
+    }))
+    .filter((p) => p.props.posts.length > 0);
+}
+
+const { category } = Astro.params;
+const { posts } = Astro.props;
+const name = categoryName(category);
+---
+
+<Base title={name} description={`Articles about ${name} on My HydroPi.`}>
+  <h1 class="page-title">{name}</h1>
+  <p class="meta">{posts.length} {posts.length === 1 ? 'article' : 'articles'}</p>
+  <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+</Base>
